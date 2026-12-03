@@ -52,7 +52,7 @@ export async function POST(req: NextRequest) {
   try {
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
-      from: process.env.CONTACT_FROM_EMAIL || "Fernanda Gonçalves <contact@fernanda-goncalves.com>",
+      from: process.env.CONTACT_FROM_EMAIL || "Fernanda Gonçalves Portfolio <onboarding@resend.dev>",
       to,
       replyTo: email,
       subject: `New message from ${safeName} — Portfolio`,
