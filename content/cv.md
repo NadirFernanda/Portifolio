@@ -1,7 +1,7 @@
 # Fernanda Gonçalves
 Computer Engineer · Full Stack Developer
 Angola · Remote
-contact@fernanda-goncalves.com · +244 938 115 567
+fernanda@fernandagoncalves.dev · +244 938 115 567
 www.fernandagoncalves.dev · github.com/NadirFernanda
 
 ## Profile

@@ -4,7 +4,7 @@ export const contactLinks: ContactLink[] = [
   {
     id: "email",
     label: "Email",
-    href: "mailto:contact@fernanda-goncalves.com",
+    href: "mailto:fernanda@fernandagoncalves.dev",
     type: "email",
   },
   {
