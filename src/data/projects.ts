@@ -49,34 +49,28 @@ export const projects: Project[] = [
   },
   {
     id: "angolawifi",
-    name: "AngolWifi",
-    tagline: "ISP online shop + management system — two apps, one monorepo",
+    name: "AngolWifi — Online Store",
+    tagline: "Customer-facing shop for internet plans and vouchers",
     description:
-      "Monorepo with two independent Laravel apps: an online shop (Loja) for end-customers to buy plans and vouchers, and a backoffice management system (SGA) for internal operations. They communicate via internal HTTP API — if the shop goes down, the SGA keeps running. Payments via EMIS GPO (Multicaixa Express + Angolan bank card).",
+      "Customer-facing online store where AngolWifi clients can browse and buy internet plans and vouchers. It integrates EMIS GPO for local payments and communicates with the company's separate internal management system through an API.",
     problem:
-      "The company needed both a public-facing shop and an internal management system, with local payment methods and separate operations for each application.",
-    role: "Designed and built both apps — architecture decisions, backend, frontend, EMIS GPO payment integration, server configuration, and production deploy.",
+      "Customers needed a direct online way to purchase plans and vouchers using payment methods available in Angola.",
+    role: "Designed and built the online store, including the customer experience, backend, EMIS GPO integration, server configuration and deployment.",
     stack: [
       "Laravel 12",
       "PHP 8.4",
-      "PostgreSQL",
       "SQLite",
       "Blade",
       "Vite",
       "Nginx",
       "PHP-FPM",
-      "Spatie Permission",
-      "Spatie Activity Log",
-      "DomPDF",
-      "Maatwebsite Excel",
     ],
     highlights: [
-      "Monorepo, two isolated Laravel apps (Loja + SGA) communicating via internal API — failure isolation by design",
+      "Separate customer-facing application, connected to the management system through an internal API",
       "EMIS GPO integration through a hosted payment flow, keeping card entry outside the application",
-      "SGA on PostgreSQL (complex relations, RBAC, audit logs); Loja on SQLite (simple tables, zero infra overhead)",
+      "SQLite database for the online store",
       "Zero CSS framework — namespaced handcrafted CSS per page (.co-*, .ck-*, .cc-*), minimal bundle, no build step for styles",
       "Signed URLs (Laravel URL::signedRoute) for IDOR protection on all customer-facing links",
-      "Spatie Activity Log for full audit trail in the SGA; Spatie Permission for Admin / Gestor / Revendedor / Staff roles",
       "Nginx serves static assets directly; PHP-FPM via Unix socket — lower latency than TCP localhost",
     ],
     images: {
@@ -190,9 +184,9 @@ export const projects: Project[] = [
   {
     id: "angolawifi-management",
     name: "AngolWifi — Management System",
-    tagline: "Internal company management platform",
+    tagline: "Separate internal management platform for AngolWifi",
     description:
-      "Internal management system for an Angolan ISP — covering clients, service plans, vouchers, technical support, and direct MikroTik router control. WhatsApp notifications for expiry alerts and billing reminders, with scheduled automation running around the clock.",
+      "Independent internal management system for AngolWifi, covering clients, service plans, vouchers, technical support and direct MikroTik router control. It also handles WhatsApp notifications and scheduled operations. This is a separate system from the public online store.",
     problem:
       "AngolWifi was managing clients, contracts, and support through disconnected tools. There was no automation for plan expiration, no audit trail, and no direct integration with MikroTik routers.",
     role: "Designed and built: system architecture, backend services, frontend, MikroTik RouterOS API integration, scheduled automation, and internal deployment — bringing in contractors when the scope called for it.",
@@ -222,7 +216,7 @@ export const projects: Project[] = [
     },
     links: {},
     status: "production",
-    featured: false,
+    featured: true,
     year: 2024,
   },
   {

@@ -17,7 +17,8 @@ Independent Software Developer · Angola / Remote
 ## Selected projects
 - AMIS — Corporate platform for an Angolan mining consultancy. Built multilingual content, administration and a commercial inbox with separate access permissions. Laravel, PHP, Blade.
 - ISP-Bié — Institutional website and admissions workflows for a higher-education institute. Laravel, Blade, Tailwind CSS.
-- AngolWifi — Online shop and internal management platform for a connectivity provider, including local payment integration. Laravel, PostgreSQL, PHP.
+- AngolWifi Online Store — Customer-facing shop for internet plans and vouchers with local payment integration. Laravel, PHP, SQLite.
+- AngolWifi Management System — Separate internal system for clients, plans, support and MikroTik operations. Laravel, PHP, PostgreSQL.
 - MedFreela — Healthcare professional hiring platform with scheduling and payment workflows. Next.js, React, TypeScript, PostgreSQL.
 - 24h Remoto — Marketplace connecting clients and freelancers in Angola. Laravel, Livewire, PHP.
 
