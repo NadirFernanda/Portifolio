@@ -1,0 +1,69 @@
+"""Generate the downloadable CV from content/cv.md.
+
+Requires: pip install reportlab
+"""
+
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+from reportlab.lib import colors
+from reportlab.lib.enums import TA_CENTER
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "content" / "cv.md"
+OUTPUT = ROOT / "public" / "cv" / "fernanda-goncalves-cv.pdf"
+
+
+def register_fonts():
+    candidates = [
+        (Path("C:/Windows/Fonts/arial.ttf"), Path("C:/Windows/Fonts/arialbd.ttf")),
+        (Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"), Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")),
+    ]
+    for regular, bold in candidates:
+        if regular.exists() and bold.exists():
+            pdfmetrics.registerFont(TTFont("CVRegular", str(regular)))
+            pdfmetrics.registerFont(TTFont("CVBold", str(bold)))
+            pdfmetrics.registerFontFamily("CVRegular", normal="CVRegular", bold="CVBold")
+            return "CVRegular", "CVBold"
+    raise RuntimeError("Install Arial or DejaVu Sans before generating the CV")
+
+
+def main():
+    regular, bold = register_fonts()
+    body = ParagraphStyle("Body", fontName=regular, fontSize=9.2, leading=13, textColor=colors.HexColor("#263238"), spaceAfter=5)
+    name = ParagraphStyle("Name", parent=body, fontName=bold, fontSize=20, leading=24, textColor=colors.HexColor("#183153"), alignment=TA_CENTER, spaceAfter=4)
+    intro = ParagraphStyle("Intro", parent=body, fontSize=9, leading=12, alignment=TA_CENTER, spaceAfter=3)
+    heading = ParagraphStyle("Heading", parent=body, fontName=bold, fontSize=11, leading=14, textColor=colors.HexColor("#183153"), spaceBefore=11, spaceAfter=5)
+    bullet = ParagraphStyle("Bullet", parent=body, leftIndent=13, firstLineIndent=-9, spaceAfter=6)
+
+    story = []
+    for line in SOURCE.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            story.append(Spacer(1, 3))
+        elif line.startswith("# "):
+            story.append(Paragraph(escape(line[2:]), name))
+        elif line.startswith("## "):
+            story.append(Paragraph(escape(line[3:]), heading))
+        elif line.startswith("- "):
+            story.append(Paragraph("• " + escape(line[2:]), bullet))
+        elif not any(isinstance(item, Paragraph) and item.style.name == "Heading" for item in story):
+            story.append(Paragraph(escape(line), intro))
+        else:
+            story.append(Paragraph(escape(line), body))
+
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    doc = SimpleDocTemplate(str(OUTPUT), pagesize=A4, rightMargin=42, leftMargin=42, topMargin=34, bottomMargin=34,
+                            title="Fernanda Gonçalves — CV", author="Fernanda Gonçalves")
+    doc.build(story)
+    print(OUTPUT)
+
+
+if __name__ == "__main__":
+    main()

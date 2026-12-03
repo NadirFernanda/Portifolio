@@ -17,8 +17,6 @@ const schema = z.object({
   message: z.string().min(10).max(2000),
 });
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function POST(req: NextRequest) {
   let body: unknown;
 
@@ -38,8 +36,9 @@ export async function POST(req: NextRequest) {
 
   const { name, email, message } = parsed.data;
   const to = process.env.CONTACT_EMAIL ?? "";
+  const apiKey = process.env.RESEND_API_KEY;
 
-  if (!to) {
+  if (!to || !apiKey) {
     return NextResponse.json(
       { error: "Server configuration error." },
       { status: 500 }
@@ -51,9 +50,9 @@ export async function POST(req: NextRequest) {
   const safeMessage = escapeHtml(message);
 
   try {
-    await resend.emails.send({
-      // Once you verify a domain in Resend, replace with: "Fernanda Gonçalves <contact@your-domain.com>"
-      from: "Fernanda Gonçalves Portfolio <onboarding@resend.dev>",
+    const resend = new Resend(apiKey);
+    const { error } = await resend.emails.send({
+      from: process.env.CONTACT_FROM_EMAIL || "Fernanda Gonçalves <contact@fernanda-goncalves.com>",
       to,
       replyTo: email,
       subject: `New message from ${safeName} — Portfolio`,
@@ -68,6 +67,13 @@ export async function POST(req: NextRequest) {
         </div>
       `,
     });
+
+    if (error) {
+      return NextResponse.json(
+        { error: "Failed to send message. Please try email directly." },
+        { status: 502 }
+      );
+    }
 
     return NextResponse.json({ success: true });
   } catch {

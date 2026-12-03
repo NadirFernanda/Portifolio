@@ -7,7 +7,6 @@ export interface Translations {
     projects: string;
     skills: string;
     experience: string;
-    testimonials: string;
     contact: string;
     hireMe: string;
   };
@@ -27,9 +26,9 @@ export interface Translations {
     label: string;
     title: string;
     description: string;
-    statsYearsExp: string;
     statsProjects: string;
-    statsServers: string;
+    statsLanguages: string;
+    statsLocation: string;
     highlights: string[];
     whatIDeliver: string;
     availability: string;
@@ -76,11 +75,6 @@ export interface Translations {
       education: string;
     };
   };
-  testimonials: {
-    label: string;
-    title: string;
-    description: string;
-  };
   contact: {
     label: string;
     title: string;
@@ -125,14 +119,13 @@ export const translations: Record<Language, Translations> = {
       projects: "Projects",
       skills: "Skills",
       experience: "Experience",
-      testimonials: "Testimonials",
       contact: "Contact",
       hireMe: "Hire Me",
     },
     hero: {
       available: "Available for new opportunities",
       tagline:
-        "9 production systems, designed and built by me — from database schema and REST API to Linux server config and deploy. I bring in contractors when the scope calls for it, and lead the team.",
+        "I build web platforms from database design and APIs to interfaces, Linux servers and deployment — with work across healthcare, education, connectivity and mining.",
       getInTouch: "Get in Touch",
       seeMyWork: "See My Work",
       scroll: "scroll",
@@ -140,15 +133,15 @@ export const translations: Record<Language, Translations> = {
     person: {
       title: "Computer Engineer",
       subtitle: "Full Stack Developer · Systems Architect",
-      bio: "9 systems currently running in production — all designed and built by me. I bring in contractors on a project basis when the scope requires it, coordinating the team from architecture to deploy.\n\nI handle architecture, REST APIs, frontend interfaces, PostgreSQL schemas, Linux server configuration, Nginx, PM2, and SSL. Healthcare platforms, ISP management systems, institutional websites — I've shipped across all three sectors.\n\nBased in Angola (UTC+1). Available for remote contracts and full-time positions globally.",
+      bio: "I design, build and deploy web platforms for organizations in healthcare, education, connectivity and mining. My work includes backend APIs, frontend interfaces, PostgreSQL databases and Linux infrastructure.\n\nThe project case studies below show the problems addressed, the technologies used and my contribution.\n\nBased in Angola (UTC+1) and open to remote opportunities.",
     },
     about: {
       label: "About",
       title: "Who I Am",
       description: "A computer engineer who ships — from the first commit to the live server.",
-      statsYearsExp: "Years Shipping to Production",
-      statsProjects: "Live Production Systems",
-      statsServers: "Linux Servers Configured",
+      statsProjects: "Project case studies",
+      statsLanguages: "Site languages",
+      statsLocation: "Angola time zone",
       highlights: [
         "Full-stack systems from scratch to production",
         "Linux server config, Nginx, PM2, SSL",
@@ -180,7 +173,7 @@ export const translations: Record<Language, Translations> = {
     projects: {
       label: "Work",
       title: "Featured Projects",
-      description: "Real systems built and deployed in production — not demos or tutorials.",
+      description: "Selected web projects, including public platforms and private systems.",
       liveDemo: "Live Demo",
       privateSystem: "Private System",
       viewDetails: "View details",
@@ -210,11 +203,6 @@ export const translations: Record<Language, Translations> = {
         contract: "Contract",
         education: "Education",
       },
-    },
-    testimonials: {
-      label: "Testimonials",
-      title: "What Clients Say",
-      description: "Words from the people who worked with me and use the systems I built.",
     },
     contact: {
       label: "Contact",
@@ -260,14 +248,13 @@ export const translations: Record<Language, Translations> = {
       projects: "Projetos",
       skills: "Habilidades",
       experience: "Experiência",
-      testimonials: "Testemunhos",
       contact: "Contato",
       hireMe: "Contratar",
     },
     hero: {
       available: "Disponível para novas oportunidades",
       tagline:
-        "9 sistemas em produção, concebidos e desenvolvidos por mim — do schema da base de dados e API REST à configuração do servidor Linux e deploy. Subcontrato quando o âmbito exige, e coordeno a equipa.",
+        "Desenvolvo plataformas web da base de dados e das APIs às interfaces, servidores Linux e publicação — com projectos em saúde, ensino, conectividade e mineração.",
       getInTouch: "Entrar em Contato",
       seeMyWork: "Ver Meu Trabalho",
       scroll: "rolar",
@@ -275,15 +262,15 @@ export const translations: Record<Language, Translations> = {
     person: {
       title: "Engenheira Informática",
       subtitle: "Desenvolvedora Full Stack · Arquiteta de Sistemas",
-      bio: "9 sistemas actualmente em produção — todos concebidos e desenvolvidos por mim. Subcontrato pessoal pontualmente quando o âmbito do projecto exige, coordenando a equipa da arquitectura ao deploy.\n\nTrato de arquitectura, APIs REST, interfaces frontend, schemas PostgreSQL, configuração de servidor Linux, Nginx, PM2 e SSL. Plataformas de saúde, sistemas de gestão de ISP, sites institucionais — já entreguei nos três sectores.\n\nBaseada em Angola (UTC+1). Disponível para contratos remotos e posições full-time globalmente.",
+      bio: "Concebo, desenvolvo e publico plataformas web para organizações nas áreas da saúde, ensino, conectividade e mineração. O meu trabalho inclui APIs, interfaces, bases de dados PostgreSQL e infraestrutura Linux.\n\nOs projectos abaixo mostram os problemas abordados, as tecnologias utilizadas e a minha contribuição.\n\nBaseada em Angola (UTC+1) e aberta a oportunidades remotas.",
     },
     about: {
       label: "Sobre",
       title: "Quem Sou",
       description: "Uma engenheira informática que entrega — do primeiro commit ao servidor em produção.",
-      statsYearsExp: "Anos a Entregar em Produção",
-      statsProjects: "Sistemas em Produção",
-      statsServers: "Servidores Linux Configurados",
+      statsProjects: "Projectos apresentados",
+      statsLanguages: "Idiomas do site",
+      statsLocation: "Fuso horário de Angola",
       highlights: [
         "Sistemas full-stack do zero à produção",
         "Configuração de servidor Linux, Nginx, PM2, SSL",
@@ -315,7 +302,7 @@ export const translations: Record<Language, Translations> = {
     projects: {
       label: "Projetos",
       title: "Projetos em Destaque",
-      description: "Sistemas reais construídos e implantados em produção — não demos ou tutoriais.",
+      description: "Projectos web seleccionados, incluindo plataformas públicas e sistemas privados.",
       liveDemo: "Demo ao Vivo",
       privateSystem: "Sistema Privado",
       viewDetails: "Ver detalhes",
@@ -345,11 +332,6 @@ export const translations: Record<Language, Translations> = {
         contract: "Contrato",
         education: "Formação",
       },
-    },
-    testimonials: {
-      label: "Testemunhos",
-      title: "O Que Dizem os Clientes",
-      description: "Palavras de quem trabalhou comigo e usa os sistemas que construí.",
     },
     contact: {
       label: "Contato",
@@ -395,14 +377,13 @@ export const translations: Record<Language, Translations> = {
       projects: "Projets",
       skills: "Compétences",
       experience: "Expérience",
-      testimonials: "Témoignages",
       contact: "Contact",
       hireMe: "M'embaucher",
     },
     hero: {
       available: "Disponible pour de nouvelles opportunités",
       tagline:
-        "9 systèmes en production, conçus et développés par moi — du schéma de base de données et de l'API REST à la configuration serveur Linux et au déploiement. Je fais appel à des prestataires selon les besoins, et je coordonne l'équipe.",
+        "Je développe des plateformes web, de la base de données et des API aux interfaces, serveurs Linux et déploiement — pour la santé, l'enseignement, la connectivité et les mines.",
       getInTouch: "Me contacter",
       seeMyWork: "Voir mes projets",
       scroll: "défiler",
@@ -410,15 +391,15 @@ export const translations: Record<Language, Translations> = {
     person: {
       title: "Ingénieure Informatique",
       subtitle: "Développeuse Full Stack · Architecte systèmes",
-      bio: "9 systèmes actuellement en production — tous conçus et développés par moi. Je fais appel à des prestataires ponctuellement lorsque l'ampleur du projet l'exige, en coordonnant l'équipe de l'architecture au déploiement.\n\nJe gère l'architecture, les APIs REST, les interfaces frontend, les schémas PostgreSQL, la configuration serveur Linux, Nginx, PM2 et SSL. Plateformes de santé, systèmes de gestion ISP, sites institutionnels — j'ai livré dans ces trois secteurs.\n\nBasée en Angola (UTC+1). Disponible pour des contrats à distance et des postes à temps plein dans le monde entier.",
+      bio: "Je conçois, développe et déploie des plateformes web pour des organisations dans la santé, l'enseignement, la connectivité et les mines. Mon travail comprend les API, les interfaces, les bases de données PostgreSQL et l'infrastructure Linux.\n\nLes projets ci-dessous présentent les problèmes abordés, les technologies utilisées et ma contribution.\n\nBasée en Angola (UTC+1) et ouverte aux opportunités à distance.",
     },
     about: {
       label: "À propos",
       title: "Qui je suis",
       description: "Une ingénieure informatique qui livre — du premier commit au serveur en production.",
-      statsYearsExp: "Ans à livrer en production",
-      statsProjects: "Systèmes en production",
-      statsServers: "Serveurs Linux configurés",
+      statsProjects: "Études de cas",
+      statsLanguages: "Langues du site",
+      statsLocation: "Fuseau horaire de l'Angola",
       highlights: [
         "Systèmes full-stack de zéro à la production",
         "Configuration serveur Linux, Nginx, PM2, SSL",
@@ -450,7 +431,7 @@ export const translations: Record<Language, Translations> = {
     projects: {
       label: "Travaux",
       title: "Projets en vedette",
-      description: "Systèmes réels construits et déployés en production — pas des démos ou tutoriels.",
+      description: "Projets web sélectionnés, y compris des plateformes publiques et des systèmes privés.",
       liveDemo: "Démo en direct",
       privateSystem: "Système privé",
       viewDetails: "Voir les détails",
@@ -480,11 +461,6 @@ export const translations: Record<Language, Translations> = {
         contract: "Contrat",
         education: "Formation",
       },
-    },
-    testimonials: {
-      label: "Témoignages",
-      title: "Ce que disent les clients",
-      description: "Les mots de ceux qui ont travaillé avec moi et utilisent les systèmes que j'ai construits.",
     },
     contact: {
       label: "Contact",

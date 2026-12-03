@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Portfolio operations
+
+The contact form requires `RESEND_API_KEY` and `CONTACT_EMAIL` in the production environment. Set `CONTACT_FROM_EMAIL` to an address on a domain verified in Resend. If Resend rejects a message, the form now shows an error and the direct email address.
+
+The downloadable CV is generated from `content/cv.md`. After editing that file, install ReportLab and run `python scripts/generate_cv.py`, then commit the updated PDF in `public/cv/`.

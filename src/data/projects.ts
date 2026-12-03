@@ -54,7 +54,7 @@ export const projects: Project[] = [
     description:
       "Monorepo with two independent Laravel apps: an online shop (Loja) for end-customers to buy plans and vouchers, and a backoffice management system (SGA) for internal operations. They communicate via internal HTTP API — if the shop goes down, the SGA keeps running. Payments via EMIS GPO (Multicaixa Express + Angolan bank card).",
     problem:
-      "The company needed both a public-facing shop and an internal management system. Coupling them would mean one failure taking down both. They also needed a PCI-DSS-compliant payment flow in a market where only EMIS GPO is a viable gateway.",
+      "The company needed both a public-facing shop and an internal management system, with local payment methods and separate operations for each application.",
     role: "Designed and built both apps — architecture decisions, backend, frontend, EMIS GPO payment integration, server configuration, and production deploy.",
     stack: [
       "Laravel 12",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     ],
     highlights: [
       "Monorepo, two isolated Laravel apps (Loja + SGA) communicating via internal API — failure isolation by design",
-      "EMIS GPO integration: iframe flow ensures card data never touches the app server — PCI-DSS compliant",
+      "EMIS GPO integration through a hosted payment flow, keeping card entry outside the application",
       "SGA on PostgreSQL (complex relations, RBAC, audit logs); Loja on SQLite (simple tables, zero infra overhead)",
       "Zero CSS framework — namespaced handcrafted CSS per page (.co-*, .ck-*, .cc-*), minimal bundle, no build step for styles",
       "Signed URLs (Laravel URL::signedRoute) for IDOR protection on all customer-facing links",
@@ -163,10 +163,10 @@ export const projects: Project[] = [
   },
   {
     id: "ispbie-billing",
-    name: "ISP BIE — Billing System",
-    tagline: "Invoice & billing management for an internet provider",
+    name: "ISP-Bié — Billing System",
+    tagline: "Invoice and billing management for a higher-education institute",
     description:
-      "Internal invoice management system built for ISP BIE, handling client billing, invoice generation, payment tracking, and financial reporting for the company's internet service operations.",
+      "Internal invoice management system for Instituto Superior Politécnico do Bié, covering invoice generation, payment tracking and financial reporting.",
     problem:
       "The company was managing invoices manually via spreadsheets, leading to errors, delays, and no real-time visibility into payment status or outstanding balances.",
     role: "Designed and built: database design, backend logic, UI, and internal deploy — bringing in contractors when the scope called for it.",
@@ -222,7 +222,7 @@ export const projects: Project[] = [
     },
     links: {},
     status: "production",
-    featured: true,
+    featured: false,
     year: 2024,
   },
   {
@@ -272,14 +272,14 @@ export const projects: Project[] = [
     name: "AMIS",
     tagline: "Corporate platform for an Angolan mining consultancy",
     description:
-      "Corporate web platform for an Angolan mining consultancy and training company, serving as the digital front door for a business selling technical consulting, mining equipment, and courses to clients across Angola, Mozambique, Namibia, and the DRC. Public visitors browse services, an equipment catalogue, courses, team and project case studies, and submit contact/quote requests. Staff manage every piece of content through a full back-office admin panel — no code changes required.",
+      "Corporate web platform for an Angolan mining consultancy and training company. Visitors can explore services, equipment and courses, then send contact or quotation requests. Staff manage content and messages through role-based back-office areas.",
     problem:
       "A static brochure site couldn't keep up with a business that needed to publish new courses, toggle equipment availability, and curate client testimonials on its own. The company needed a self-service, multilingual (PT/EN/FR) platform that felt credible to prospective clients while giving the non-technical operations team full control over content.",
     role: "Designed and built: architecture, backend, admin CRUD panel, multilingual content system, and production deploy.",
-    stack: ["Laravel 13", "PHP 8.3", "Blade", "Alpine.js", "Tailwind CSS 4", "Vite", "PHPUnit"],
+    stack: ["Laravel 13", "PHP 8.4", "Blade", "Alpine.js", "Tailwind CSS 4", "Vite", "PHPUnit"],
     highlights: [
       "Custom column-based i18n (no translation package) — translatable models store _en/_fr sibling columns resolved through Eloquent accessors with automatic fallback to Portuguese",
-      "Lean role-based access via two purpose-built middleware, instead of pulling in a full permissions package",
+      "Separate administration and commercial inbox roles, with distinct access controls",
       "Open-redirect hardening on the locale switcher — the Referer host is validated against the app URL before redirecting back",
       "Moderated user-generated content: client testimonials are created inactive and capped at one per user, requiring admin approval before publishing",
       "Consistent admin CRUD pattern across nine resource types, each with a dedicated soft activate/deactivate toggle route",

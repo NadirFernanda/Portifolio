@@ -51,7 +51,7 @@ export function ExperienceSection() {
                       </div>
                     </div>
                     <div className="flex flex-col items-start sm:items-end gap-1 text-xs text-muted">
-                      <span className="font-mono">{item.startDate} — {item.endDate}</span>
+                      <span className="font-mono">{item.startDate ? `${item.startDate} — ${item.endDate}` : item.endDate}</span>
                       <span className="flex items-center gap-1">
                         <MapPin className="h-3 w-3" />
                         {item.location}

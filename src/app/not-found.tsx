@@ -10,7 +10,7 @@ export default function NotFound() {
       <span className="text-8xl font-black text-primary/20 font-mono select-none">404</span>
       <h1 className="mt-4 text-2xl font-bold text-text">Page not found</h1>
       <p className="mt-2 text-muted text-sm max-w-xs">
-        This page doesn't exist or was moved. Let's get you back on track.
+        This page doesn&apos;t exist or was moved. Let&apos;s get you back on track.
       </p>
       <Link
         href="/"

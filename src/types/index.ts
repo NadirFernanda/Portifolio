@@ -63,7 +63,6 @@ export interface PersonData {
   subtitle: string;
   bio: string;
   photo: string;
-  yearsOfExperience: number;
   location: string;
   availableForWork: boolean;
 }

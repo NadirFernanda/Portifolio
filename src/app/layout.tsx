@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Fernanda Gonçalves",
   },
   description:
-    "Computer Engineer with 4+ years building scalable web systems, REST APIs, and Linux infrastructure. Full stack development from architecture to production deploy. Open to remote opportunities.",
+    "Computer Engineer building web platforms, APIs and Linux infrastructure for organizations in healthcare, education, connectivity and mining. Based in Angola and open to remote opportunities.",
   keywords: [
     "Computer Engineer",
     "Full Stack Developer",

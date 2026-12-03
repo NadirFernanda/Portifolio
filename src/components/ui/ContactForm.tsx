@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
 import { useContactForm } from "@/hooks/useContactForm";
+import { contactLinks } from "@/data/contact";
 import { useTranslation } from "@/i18n/LanguageContext";
 
 export function ContactForm() {
@@ -95,9 +96,14 @@ export function ContactForm() {
       </div>
 
       {status === "error" && (
-        <div className="flex items-center gap-2 text-red-400 text-sm bg-red-400/10 border border-red-400/20 rounded-lg px-4 py-3">
-          <AlertCircle className="h-4 w-4 flex-shrink-0" />
-          <span>{errorMessage}</span>
+        <div className="flex flex-col gap-2 text-red-400 text-sm bg-red-400/10 border border-red-400/20 rounded-lg px-4 py-3">
+          <div className="flex items-center gap-2">
+            <AlertCircle className="h-4 w-4 flex-shrink-0" />
+            <span>{errorMessage}</span>
+          </div>
+          <a className="underline underline-offset-2" href={contactLinks.find((link) => link.type === "email")!.href}>
+            {contactLinks.find((link) => link.type === "email")!.href.replace("mailto:", "")}
+          </a>
         </div>
       )}
 

@@ -4,16 +4,16 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { person } from "@/data/person";
-import { projects } from "@/data/projects";
+import { featuredProjects } from "@/data/projects";
 import { useTranslation } from "@/i18n/LanguageContext";
 
 export function AboutSection() {
   const { t } = useTranslation();
 
   const stats = [
-    { label: t.about.statsYearsExp, value: `${person.yearsOfExperience}+`, color: "text-primary" },
-    { label: t.about.statsProjects, value: `${projects.length}`, color: "text-secondary" },
-    { label: t.about.statsServers, value: "5+", color: "text-primary-light" },
+    { label: t.about.statsProjects, value: `${featuredProjects.length}`, color: "text-secondary" },
+    { label: t.about.statsLanguages, value: "PT · EN · FR", color: "text-primary" },
+    { label: t.about.statsLocation, value: "UTC+1", color: "text-primary-light" },
   ];
 
   return (
@@ -81,7 +81,7 @@ export function AboutSection() {
                   key={stat.label}
                   className="rounded-xl border border-border bg-surface-card p-4 text-center hover:border-primary/30 transition-colors"
                 >
-                  <div className={`text-3xl font-black ${stat.color}`}>{stat.value}</div>
+                  <div className={`text-xl sm:text-2xl font-black ${stat.color}`}>{stat.value}</div>
                   <div className="text-xs text-muted mt-1 leading-tight">{stat.label}</div>
                 </div>
               ))}

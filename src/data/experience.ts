@@ -4,13 +4,13 @@ export const experience: ExperienceItem[] = [
   {
     id: "freelance",
     title: {
-      en: "Computer Engineer",
-      pt: "Engenheira Informática",
-      fr: "Ingénieure Informatique",
+      en: "Full Stack Developer",
+      pt: "Desenvolvedora Full Stack",
+      fr: "Développeuse Full Stack",
     },
     company: "Freelance",
     type: "freelance",
-    startDate: "Jan 2022",
+    startDate: "",
     endDate: "Present",
     location: "Remote · Angola",
     responsibilities: {
@@ -64,23 +64,23 @@ export const experience: ExperienceItem[] = [
     company: "Instituto Superior Politécnico do Bié",
     type: "education",
     startDate: "Mar 2020",
-    endDate: "Oct 2025",
+    endDate: "16 Oct 2025",
     location: "Cuíto, Angola",
     responsibilities: {
       en: [
         "Studied software engineering, algorithms, data structures, and systems architecture",
         "Developed full-stack academic projects using web technologies",
-        "Graduated as one of the standout students — later contracted by the institution to build their website and billing system",
+        "Degree conferred on 16 October 2025; also developed digital systems for the institution",
       ],
       pt: [
         "Estudei engenharia de software, algoritmos, estruturas de dados e arquitetura de sistemas",
         "Desenvolvi projetos académicos full-stack com tecnologias web",
-        "Graduei-me como uma das melhores estudantes — posteriormente contratada pela instituição para construir o seu site e sistema de faturação",
+        "Outorgada em 16 de outubro de 2025; também desenvolvi sistemas digitais para a instituição",
       ],
       fr: [
         "Étudié le génie logiciel, les algorithmes, les structures de données et l'architecture des systèmes",
         "Développé des projets académiques full-stack avec des technologies web",
-        "Diplômée parmi les meilleures étudiantes — par la suite recrutée par l'institution pour construire son site web et son système de facturation",
+        "Diplôme délivré le 16 octobre 2025 ; j'ai également développé des systèmes numériques pour l'établissement",
       ],
     },
     technologies: [

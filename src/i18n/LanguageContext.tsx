@@ -3,8 +3,7 @@
 import {
   createContext,
   useContext,
-  useState,
-  useEffect,
+  useSyncExternalStore,
   type ReactNode,
 } from "react";
 import { translations, type Language, type Translations } from "./translations";
@@ -21,19 +20,30 @@ const LanguageContext = createContext<LanguageContextValue>({
   t: translations.en,
 });
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Language>("en");
+function subscribe(onStoreChange: () => void) {
+  window.addEventListener("storage", onStoreChange);
+  window.addEventListener("portfolio-language-change", onStoreChange);
+  return () => {
+    window.removeEventListener("storage", onStoreChange);
+    window.removeEventListener("portfolio-language-change", onStoreChange);
+  };
+}
 
-  useEffect(() => {
-    const saved = localStorage.getItem("lang") as Language | null;
-    if (saved && (saved === "en" || saved === "pt" || saved === "fr")) {
-      setLangState(saved);
-    }
-  }, []);
+function getSnapshot(): Language {
+  const saved = localStorage.getItem("lang");
+  return saved === "pt" || saved === "fr" ? saved : "en";
+}
+
+function getServerSnapshot(): Language {
+  return "en";
+}
+
+export function LanguageProvider({ children }: { children: ReactNode }) {
+  const lang = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   function setLang(newLang: Language) {
-    setLangState(newLang);
     localStorage.setItem("lang", newLang);
+    window.dispatchEvent(new Event("portfolio-language-change"));
   }
 
   return (
