@@ -40,3 +40,15 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 The contact form requires `RESEND_API_KEY` and `CONTACT_EMAIL` in the production environment. Set `CONTACT_FROM_EMAIL` to an address on a domain verified in Resend. If Resend rejects a message, the form now shows an error and the direct email address.
 
 The downloadable CV is generated from `content/cv.md`. After editing that file, install ReportLab and run `python scripts/generate_cv.py`, then commit the updated PDF in `public/cv/`.
+
+### Testemunhos com moderação
+
+Os visitantes podem enviar testemunhos pelo formulário. O envio fica `pending` e apenas os aprovados são exibidos. O email de quem enviou só aparece no painel privado e não é incluído na API pública.
+
+1. Crie um projeto Supabase e execute `database/portfolio_testimonials.sql` no SQL Editor.
+2. Num terminal privado, execute `node scripts/create-testimonial-admin-secret.mjs`. Guarde a palavra-passe gerada; o script apresenta-a uma única vez.
+3. Configure no Vercel as variáveis `TESTIMONIAL_SUPABASE_URL` (Project URL), `TESTIMONIAL_SUPABASE_SECRET_KEY` (secret API key, apenas no servidor), `TESTIMONIAL_ADMIN_EMAIL`, `TESTIMONIAL_ADMIN_PASSWORD_HASH` e `TESTIMONIAL_SESSION_SECRET`. Nunca use prefixo `NEXT_PUBLIC_` nestas variáveis.
+4. Configure `TESTIMONIALS_ENABLED=true` e faça um novo deploy. O formulário e a ligação no menu ficam ocultos até todas as variáveis estarem configuradas.
+5. Aceda a `/admin/testimonials/login` com o email configurado e a palavra-passe gerada. Pode aprovar, rejeitar ou devolver testemunhos ao estado pendente.
+
+Guarde as chaves e a palavra-passe fora do repositório. As rotas do servidor são as únicas que usam a chave Supabase. Os envios têm limite de três por IP em 24 horas; as tentativas de acesso falhadas ao painel têm limite de cinco por IP em 15 minutos.

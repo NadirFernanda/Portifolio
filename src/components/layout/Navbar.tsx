@@ -8,7 +8,7 @@ import { useScrollSpy } from "@/hooks/useScrollSpy";
 import { useTranslation } from "@/i18n/LanguageContext";
 import type { Language } from "@/i18n/translations";
 
-const NAV_IDS = ["home", "about", "projects", "skills", "experience", "contact"];
+const NAV_IDS = ["home", "about", "projects", "skills", "experience", "testimonials", "contact"];
 
 const LANGUAGES: { code: Language; label: string }[] = [
   { code: "en", label: "EN" },
@@ -16,7 +16,7 @@ const LANGUAGES: { code: Language; label: string }[] = [
   { code: "fr", label: "FR" },
 ];
 
-export function Navbar() {
+export function Navbar({ showTestimonials }: { showTestimonials: boolean }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const activeSection = useScrollSpy(NAV_IDS);
@@ -31,6 +31,7 @@ export function Navbar() {
     { id: "projects", label: t.nav.projects },
     { id: "skills", label: t.nav.skills },
     { id: "experience", label: t.nav.experience },
+    ...(showTestimonials ? [{ id: "testimonials", label: t.nav.testimonials }] : []),
     { id: "contact", label: t.nav.contact },
   ];
 
@@ -66,7 +67,7 @@ export function Navbar() {
         </a>
 
         {/* Desktop links */}
-        <ul className="hidden md:flex items-center gap-0.5">
+        <ul className="hidden lg:flex items-center gap-0.5">
           {navLinks.map((link) => (
             <li key={link.id}>
               <a
@@ -85,7 +86,7 @@ export function Navbar() {
         </ul>
 
         {/* Language switcher + CTA */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-3">
           <div className="flex items-center font-mono text-xs">
             {LANGUAGES.map((l, i) => (
               <div key={l.code} className="flex items-center">
@@ -116,7 +117,7 @@ export function Navbar() {
         {/* Mobile menu button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden p-2 text-muted hover:text-primary transition-colors"
+          className="lg:hidden p-2 text-muted hover:text-primary transition-colors"
           aria-label="Toggle menu"
         >
           {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -125,7 +126,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden fixed inset-x-0 top-16 bottom-0 bg-surface backdrop-blur-xl overflow-y-auto px-4 py-4">
+        <div className="lg:hidden fixed inset-x-0 top-16 bottom-0 bg-surface backdrop-blur-xl overflow-y-auto px-4 py-4">
           <ul className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <li key={link.id}>

@@ -4,6 +4,7 @@ import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { LanguageProvider } from "@/i18n/LanguageContext";
 import { Navbar } from "@/components/layout/Navbar";
+import { showTestimonials } from "@/lib/server/testimonialFeature";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -105,7 +106,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen antialiased" suppressHydrationWarning>
         <LanguageProvider>
-          <Navbar />
+          <Navbar showTestimonials={showTestimonials()} />
           {children}
         </LanguageProvider>
         {process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID && (
