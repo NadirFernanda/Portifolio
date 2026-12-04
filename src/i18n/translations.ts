@@ -113,6 +113,14 @@ export interface Translations {
     nextProject: string;
     otherProjects: string;
     screenshots: string;
+    screenshot: string;
+    liveStatus: string;
+    openScreenshot: string;
+    expandScreenshot: string;
+    closeScreenshot: string;
+    previousScreenshot: string;
+    nextScreenshot: string;
+    lightboxHint: string;
   };
 }
 
@@ -248,6 +256,14 @@ export const translations: Record<Language, Translations> = {
       nextProject: "Next project",
       otherProjects: "Other projects",
       screenshots: "Screenshots",
+      screenshot: "screenshot",
+      liveStatus: "Live",
+      openScreenshot: "Open screenshot",
+      expandScreenshot: "Click to expand",
+      closeScreenshot: "Close screenshot",
+      previousScreenshot: "Previous screenshot",
+      nextScreenshot: "Next screenshot",
+      lightboxHint: "ESC to close · ← → to navigate",
     },
   },
 
@@ -382,6 +398,14 @@ export const translations: Record<Language, Translations> = {
       nextProject: "Próximo projeto",
       otherProjects: "Outros projetos",
       screenshots: "Capturas de ecrã",
+      screenshot: "captura de ecrã",
+      liveStatus: "Em produção",
+      openScreenshot: "Abrir captura de ecrã",
+      expandScreenshot: "Clique para ampliar",
+      closeScreenshot: "Fechar captura",
+      previousScreenshot: "Captura anterior",
+      nextScreenshot: "Próxima captura",
+      lightboxHint: "ESC para fechar · ← → para navegar",
     },
   },
 
@@ -516,6 +540,14 @@ export const translations: Record<Language, Translations> = {
       nextProject: "Projet suivant",
       otherProjects: "Autres projets",
       screenshots: "Captures d'écran",
+      screenshot: "capture d'écran",
+      liveStatus: "En ligne",
+      openScreenshot: "Ouvrir la capture d'écran",
+      expandScreenshot: "Cliquer pour agrandir",
+      closeScreenshot: "Fermer la capture",
+      previousScreenshot: "Capture précédente",
+      nextScreenshot: "Capture suivante",
+      lightboxHint: "ESC pour fermer · ← → pour naviguer",
     },
   },
 };

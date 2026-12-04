@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ExternalLink, LockKeyhole, ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { Project } from "@/types";
 import { projects } from "@/data/projects";
+import { localizeProject } from "@/data/projectDetailCopy";
 import { useTranslation } from "@/i18n/LanguageContext";
 
 function GithubIcon({ className }: { className?: string }) {
@@ -23,7 +24,10 @@ const fadeUp = (delay = 0) => ({
   transition: { duration: 0.5, delay, ease: "easeOut" as const },
 });
 
-function OtherProjectCard({ project }: { project: Project }) {
+function OtherProjectCard({ project: baseProject }: { project: Project }) {
+  const { lang } = useTranslation();
+  const project = localizeProject(baseProject, lang);
+
   return (
     <Link
       href={`/projects/${project.id}`}
@@ -51,28 +55,34 @@ function OtherProjectCard({ project }: { project: Project }) {
   );
 }
 
-export function ProjectDetailClient({ project }: { project: Project }) {
-  const { t } = useTranslation();
+export function ProjectDetailClient({ project: baseProject }: { project: Project }) {
+  const { t, lang } = useTranslation();
   const pd = t.projectDetail;
+  const project = localizeProject(baseProject, lang);
+
+  useEffect(() => {
+    document.title = `${project.name} | Fernanda Gonçalves`;
+  }, [project.name]);
 
   const currentIndex = projects.findIndex((p) => p.id === project.id);
-  const prevProject = projects[(currentIndex - 1 + projects.length) % projects.length];
-  const nextProject = projects[(currentIndex + 1) % projects.length];
+  const prevProject = localizeProject(projects[(currentIndex - 1 + projects.length) % projects.length], lang);
+  const nextProject = localizeProject(projects[(currentIndex + 1) % projects.length], lang);
   const otherProjects = projects.filter((p) => p.id !== project.id).slice(0, 2);
 
   const screenshots = project.images.screenshots;
+  const screenshotCount = screenshots.length;
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const closeLightbox = useCallback(() => setLightboxIndex(null), []);
 
   const goPrev = useCallback(() =>
-    setLightboxIndex((i) => (i === null ? null : (i - 1 + screenshots.length) % screenshots.length)),
-    [screenshots.length]
+    setLightboxIndex((i) => (i === null ? null : (i - 1 + screenshotCount) % screenshotCount)),
+    [screenshotCount]
   );
 
   const goNext = useCallback(() =>
-    setLightboxIndex((i) => (i === null ? null : (i + 1) % screenshots.length)),
-    [screenshots.length]
+    setLightboxIndex((i) => (i === null ? null : (i + 1) % screenshotCount)),
+    [screenshotCount]
   );
 
   useEffect(() => {
@@ -108,7 +118,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
                 onClick={() => setLightboxIndex(0)}
                 className="relative w-full rounded-2xl overflow-hidden border border-border mb-10 group cursor-zoom-in block bg-surface-card"
                 style={{ minHeight: "280px", maxHeight: "560px", height: "56.25vw" }}
-                aria-label="Open screenshot"
+                aria-label={pd.openScreenshot}
               >
                 {/* Blurred background — fills the space when screenshot is portrait */}
                 <Image
@@ -126,7 +136,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
                   <div className="relative h-full w-full">
                     <Image
                       src={screenshots[0]}
-                      alt={`${project.name} screenshot`}
+                      alt={`${project.name} — ${pd.screenshot}`}
                       fill
                       priority
                       quality={90}
@@ -137,7 +147,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
                 </div>
                 {/* zoom hint */}
                 <div className="absolute bottom-3 right-3 bg-surface/70 backdrop-blur-sm border border-border text-muted text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity z-10">
-                  🔍 Click to expand
+                  🔍 {pd.expandScreenshot}
                 </div>
               </button>
             </motion.div>
@@ -152,7 +162,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
               {project.status === "production" && (
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded-full bg-primary/10 border border-primary/30 text-primary">
                   <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse inline-block" />
-                  Live
+                  {pd.liveStatus}
                 </span>
               )}
             </div>
@@ -264,11 +274,11 @@ export function ProjectDetailClient({ project }: { project: Project }) {
                     onClick={() => setLightboxIndex(i)}
                     className="group relative rounded-xl overflow-hidden border border-border bg-surface-card hover:border-primary/40 transition-all duration-300 cursor-zoom-in"
                     style={{ paddingBottom: "56.25%" }}
-                    aria-label={`Screenshot ${i + 1}`}
+                    aria-label={`${pd.screenshot} ${i + 1}`}
                   >
                     <Image
                       src={src}
-                      alt={`${project.name} screenshot ${i + 1}`}
+                      alt={`${project.name} — ${pd.screenshot} ${i + 1}`}
                       fill
                       className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                       sizes="(max-width: 640px) 50vw, 33vw"
@@ -354,7 +364,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
             <button
               onClick={closeLightbox}
               className="absolute top-4 right-4 p-2 rounded-xl border border-border text-muted hover:text-primary hover:border-primary/40 transition-all bg-surface-card"
-              aria-label="Close"
+              aria-label={pd.closeScreenshot}
             >
               <X className="h-5 w-5" />
             </button>
@@ -369,7 +379,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
               <button
                 onClick={(e) => { e.stopPropagation(); goPrev(); }}
                 className="absolute left-3 sm:left-6 p-2.5 rounded-xl border border-border text-muted hover:text-primary hover:border-primary/40 transition-all bg-surface-card"
-                aria-label="Previous"
+                aria-label={pd.previousScreenshot}
               >
                 <ChevronLeft className="h-5 w-5" />
               </button>
@@ -388,7 +398,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
             >
               <Image
                 src={screenshots[lightboxIndex]}
-                alt={`${project.name} screenshot ${lightboxIndex + 1}`}
+                alt={`${project.name} — ${pd.screenshot} ${lightboxIndex + 1}`}
                 fill
                 quality={95}
                 className="object-contain rounded-xl"
@@ -401,7 +411,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
               <button
                 onClick={(e) => { e.stopPropagation(); goNext(); }}
                 className="absolute right-3 sm:right-6 p-2.5 rounded-xl border border-border text-muted hover:text-primary hover:border-primary/40 transition-all bg-surface-card"
-                aria-label="Next"
+                aria-label={pd.nextScreenshot}
               >
                 <ChevronRight className="h-5 w-5" />
               </button>
@@ -409,7 +419,7 @@ export function ProjectDetailClient({ project }: { project: Project }) {
 
             {/* ESC hint */}
             <span className="absolute bottom-4 left-1/2 -translate-x-1/2 text-xs text-muted/50 font-mono hidden sm:block">
-              ESC to close · ← → to navigate
+              {pd.lightboxHint}
             </span>
           </motion.div>
         )}

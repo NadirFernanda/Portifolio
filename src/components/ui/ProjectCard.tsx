@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ExternalLink, LockKeyhole, ArrowRight } from "lucide-react";
 import type { Project } from "@/types";
 import { projectCardSummaries } from "@/data/projectCardSummaries";
+import { localizeProject } from "@/data/projectDetailCopy";
 import { useTranslation } from "@/i18n/LanguageContext";
 
 function GithubIcon({ className }: { className?: string }) {
@@ -44,8 +45,9 @@ interface ProjectCardProps {
   priority?: boolean;
 }
 
-export function ProjectCard({ project, priority = false }: ProjectCardProps) {
+export function ProjectCard({ project: baseProject, priority = false }: ProjectCardProps) {
   const { t, lang } = useTranslation();
+  const project = localizeProject(baseProject, lang);
   const gradient = projectGradients[project.id] ?? "from-stone-900/60 via-surface-card to-surface-card";
   const accent = projectAccent[project.id] ?? "#F59E0B";
   const summary = projectCardSummaries[project.id]?.[lang] ?? project.description;
@@ -56,7 +58,7 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
       <Link
         href={`/projects/${project.id}`}
         className="absolute inset-0 z-0 rounded-2xl"
-        aria-label={`View ${project.name} details`}
+        aria-label={`${t.projects.viewDetails}: ${project.name}`}
       />
 
       {/* Thumbnail */}
@@ -66,7 +68,7 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
           <>
             <Image
               src={project.images.thumbnail}
-              alt={`${project.name} screenshot`}
+              alt={`${project.name} — ${t.projectDetail.screenshot}`}
               fill
               priority={priority}
               quality={priority ? 90 : 75}
@@ -114,7 +116,7 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
         {project.status === "production" && (
           <span className="absolute bottom-3 left-3 z-10 inline-flex items-center gap-1.5 text-xs font-medium px-2 py-1 rounded-full bg-surface/70 backdrop-blur-sm border border-border" style={{ color: accent }}>
             <span className="w-1.5 h-1.5 rounded-full animate-pulse inline-block" style={{ backgroundColor: accent }} />
-            Live
+            {t.projectDetail.liveStatus}
           </span>
         )}
       </div>
