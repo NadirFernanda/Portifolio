@@ -50,12 +50,12 @@ export const projects: Project[] = [
   {
     id: "angolawifi",
     name: "AngolWifi — Online Store",
-    tagline: "Customer-facing shop for internet plans and vouchers",
+    tagline: "Online plan purchases with automatic activation",
     description:
-      "Customer-facing online store where AngolWifi clients can browse and buy internet plans and vouchers. It integrates EMIS GPO for local payments and communicates with the company's separate internal management system through an API.",
+      "Customer-facing store for internet plans and vouchers. After a customer pays through EMIS GPO, the store passes the confirmed payment to AngolWifi's separate management system via API, which activates the plan automatically. Customers no longer need to send a receipt through WhatsApp and wait for manual activation.",
     problem:
-      "Customers needed a direct online way to purchase plans and vouchers using payment methods available in Angola.",
-    role: "Designed and built the online store, including the customer experience, backend, EMIS GPO integration, server configuration and deployment.",
+      "Customers previously sent payment proof through WhatsApp and waited for a technician to verify it and activate their plan. A missed message could leave a paying customer without service for days.",
+    role: "Designed and built the online store, EMIS GPO payment integration, API handoff for automatic plan activation, server configuration and deployment.",
     stack: [
       "Laravel 12",
       "PHP 8.4",
@@ -66,8 +66,10 @@ export const projects: Project[] = [
       "PHP-FPM",
     ],
     highlights: [
-      "Separate customer-facing application, connected to the management system through an internal API",
+      "Confirmed store payment triggers automatic plan activation in the separate management system",
+      "Customers no longer need to send receipts through WhatsApp or wait for a technician to activate service",
       "EMIS GPO integration through a hosted payment flow, keeping card entry outside the application",
+      "Separate customer-facing application, connected to the management system through an internal API",
       "SQLite database for the online store",
       "Zero CSS framework — namespaced handcrafted CSS per page (.co-*, .ck-*, .cc-*), minimal bundle, no build step for styles",
       "Signed URLs (Laravel URL::signedRoute) for IDOR protection on all customer-facing links",
@@ -184,11 +186,11 @@ export const projects: Project[] = [
   {
     id: "angolawifi-management",
     name: "AngolWifi — Management System",
-    tagline: "Separate internal management platform for AngolWifi",
+    tagline: "One technician workspace with automated plan management",
     description:
-      "Independent internal management system for AngolWifi, covering clients, service plans, vouchers, technical support and direct MikroTik router control. It also handles WhatsApp notifications and scheduled operations. This is a separate system from the public online store.",
+      "Internal system that brings customer and plan management, previously split between two tools, into one interface for technicians. It connects to the separate online store to activate paid plans automatically, notifies customers five days before expiry and after plans expire, and disables expired plans through MikroTik.",
     problem:
-      "AngolWifi was managing clients, contracts, and support through disconnected tools. There was no automation for plan expiration, no audit trail, and no direct integration with MikroTik routers.",
+      "Technicians had to learn and use two interfaces for customer and plan management. They also checked payment receipts sent by WhatsApp, activated paid plans manually, tracked overdue customers and disabled expired plans on MikroTik. Missed receipts could delay service for paying customers.",
     role: "Designed and built: system architecture, backend services, frontend, MikroTik RouterOS API integration, scheduled automation, and internal deployment — bringing in contractors when the scope called for it.",
     stack: [
       "Laravel 12",
@@ -203,6 +205,9 @@ export const projects: Project[] = [
       "Maatwebsite Excel",
     ],
     highlights: [
+      "One technician interface replaces separate customer and plan management tools",
+      "Store integration activates plans automatically after confirmed payment, removing receipt checks and manual activation",
+      "Customers receive alerts five days before plan expiry and after expiry; expired plans are automatically disabled through MikroTik",
       "MikroTik RouterOS API over raw TCP/8728 — no third-party library, direct binary protocol implementation with full control over router state",
       "WhatsApp notification layer fully abstracted behind a service interface — swap Twilio, UltraMsg, or Z-API without touching any business logic",
       "Spatie Activity Log for immutable audit trail — every change records who, what, and when",
