@@ -1,25 +1,30 @@
 # Fernanda Gonçalves
 Engenheira Informática · Desenvolvedora Full Stack
-Angola · Remoto
+Angola · Trabalho remoto
 fernanda@fernandagoncalves.dev · +244 938 115 567
-www.fernandagoncalves.dev · github.com/NadirFernanda
+[Portfólio](https://www.fernandagoncalves.dev) · [LinkedIn](https://www.linkedin.com/in/fernanda-gon%C3%A7alves-70892a350/) · [GitHub](https://github.com/NadirFernanda)
 
 ## Perfil
-Desenvolvedora full stack que transforma processos manuais e dispersos em sistemas web operacionais para ensino, conectividade, saúde e mineração. Desenvolvi admissões digitais com correção anónima, compras online de planos de internet ligadas à operação interna e fluxos de contratação com pagamentos locais. Acompanho os projectos desde os requisitos e o desenho da base de dados até à publicação em produção. Disponível para oportunidades remotas em engenharia de software.
-
-## Experiência profissional
-Desenvolvedora de Software Independente · Angola / Remoto
-- ISP-Bié — Substituí etapas em papel dos exames de acesso por um fluxo digital de candidatura, confirmação de pagamento, análise documental, distribuição por salas e divulgação de resultados. A correção anónima e os registos de auditoria tornam as decisões rastreáveis entre sete perfis de funcionários.
-- AngolWifi — Criei uma loja online com pagamentos locais EMIS GPO e liguei-a por API a um sistema de gestão separado. Os clientes podem comprar planos e vouchers online; a equipa gere clientes, apoio, avisos de expiração e operações MikroTik no sistema interno.
-- AMIS — Transformei um site estático numa plataforma multilingue onde a equipa pode publicar cursos e atualizar equipamentos, além de tratar pedidos através de uma caixa de entrada comercial com permissões próprias, sem depender de uma pessoa de desenvolvimento para alterações de rotina.
-- MedFreela — Desenvolvi um fluxo de contratação até ao pagamento, com marcação de turnos, acesso por perfil e pagamentos locais, para que instituições de saúde encontrem e contratem profissionais independentes numa plataforma adaptada a Angola.
-- 24h Remoto — Desenvolvi fluxos de propostas, pagamento protegido, resolução de disputas e pagamentos locais para que clientes e freelancers em Angola possam negociar, pagar e entregar trabalho remoto num processo estruturado.
+Engenheira informática focada em plataformas web para processos operacionais. Desenvolvo com Laravel, React/Next.js e PostgreSQL e acompanho a entrega até à produção em Linux. Digitalizei candidaturas antes feitas em papel e desenvolvo sistemas com pagamentos locais e gestão operacional.
 
 ## Competências técnicas
-PHP · Laravel · JavaScript · TypeScript · React · Next.js · PostgreSQL · APIs REST · Linux · Nginx · Git
+Backend: PHP · Laravel · APIs REST
+Frontend: TypeScript · JavaScript · React · Next.js
+Dados e infraestrutura: PostgreSQL · Linux · Nginx · Git
+
+## Experiência profissional
+Desenvolvedora de Software Independente · Angola / Remoto · nov. 2025 — presente
+- Concebo e entrego plataformas web de ponta a ponta, do levantamento de requisitos e desenho da base de dados às interfaces, integrações e publicação em produção.
+
+## Projetos selecionados
+- [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 · Laravel/PHP — Criei uma plataforma multilingue para uma consultora mineira. A equipa passou a poder atualizar cursos e equipamentos e tratar pedidos comerciais em áreas com permissões separadas.
+- [24h Remoto](https://www.fernandagoncalves.dev/projects/24horas) · 2026 · Laravel/Livewire — Desenvolvi propostas, pagamentos protegidos e resolução de disputas, dando a clientes e freelancers um processo para negociar e transacionar remotamente com proteção de pagamento.
+- [AngolWifi — loja](https://www.fernandagoncalves.dev/projects/angolawifi) e [gestão](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2024 · Laravel/SQLite + PostgreSQL — Liguei a loja com pagamentos EMIS GPO ao sistema interno. Os clientes podem comprar planos e vouchers online; a equipa gere apoio, alertas de expiração e operações MikroTik.
+- [MedFreela](https://www.fernandagoncalves.dev/projects/medfreela) · 2024 · Next.js/TypeScript — Desenvolvi contratação com marcação de turnos, acesso por perfil e pagamentos locais para que instituições em Angola possam encontrar, agendar e pagar profissionais de saúde independentes.
+- [ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 · Laravel/PHP — Integrei candidaturas online no site institucional para candidatos elegíveis, independentemente da localização. A substituição das fichas impressas reduziu custos de papel e tinta; a correção anónima e a auditoria dão rastreabilidade a sete perfis de funcionários.
 
 ## Formação
-Licenciatura em Engenharia Informática, Instituto Superior Politécnico do Bié. Grau conferido em 16 de outubro de 2025.
+Licenciatura em Engenharia Informática, Instituto Superior Politécnico do Bié · 2025
 
 ## Idiomas
-Português · Inglês
+Português — fluente · Inglês — nível profissional

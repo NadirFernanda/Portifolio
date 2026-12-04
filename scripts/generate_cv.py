@@ -4,6 +4,7 @@ Requires: pip install reportlab
 """
 
 from pathlib import Path
+import re
 from xml.sax.saxutils import escape
 
 from reportlab.lib import colors
@@ -20,6 +21,21 @@ CV_FILES = (
     (ROOT / "content" / "cv.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv.pdf", "English"),
     (ROOT / "content" / "cv-pt.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv-pt.pdf", "Português"),
 )
+MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def inline_markup(line: str) -> str:
+    """Escape plain text while keeping explicit Markdown links clickable in the PDF."""
+    chunks = []
+    position = 0
+    for match in MARKDOWN_LINK.finditer(line):
+        chunks.append(escape(line[position:match.start()]))
+        label = escape(match.group(1))
+        url = escape(match.group(2), {'"': "&quot;"})
+        chunks.append(f'<link href="{url}" color="#183153">{label}</link>')
+        position = match.end()
+    chunks.append(escape(line[position:]))
+    return "".join(chunks)
 
 
 def register_fonts():
@@ -51,15 +67,15 @@ def main():
             if not line:
                 story.append(Spacer(1, 3))
             elif line.startswith("# "):
-                story.append(Paragraph(escape(line[2:]), name))
+                story.append(Paragraph(inline_markup(line[2:]), name))
             elif line.startswith("## "):
-                story.append(Paragraph(escape(line[3:]), heading))
+                story.append(Paragraph(inline_markup(line[3:]), heading))
             elif line.startswith("- "):
-                story.append(Paragraph("• " + escape(line[2:]), bullet))
+                story.append(Paragraph("• " + inline_markup(line[2:]), bullet))
             elif not any(isinstance(item, Paragraph) and item.style.name == "Heading" for item in story):
-                story.append(Paragraph(escape(line), intro))
+                story.append(Paragraph(inline_markup(line), intro))
             else:
-                story.append(Paragraph(escape(line), body))
+                story.append(Paragraph(inline_markup(line), body))
 
         output.parent.mkdir(parents=True, exist_ok=True)
         doc = SimpleDocTemplate(str(output), pagesize=A4, rightMargin=42, leftMargin=42, topMargin=34, bottomMargin=34,

@@ -2,24 +2,29 @@
 Computer Engineer · Full Stack Developer
 Angola · Remote
 fernanda@fernandagoncalves.dev · +244 938 115 567
-www.fernandagoncalves.dev · github.com/NadirFernanda
+[Portfolio](https://www.fernandagoncalves.dev) · [LinkedIn](https://www.linkedin.com/in/fernanda-gon%C3%A7alves-70892a350/) · [GitHub](https://github.com/NadirFernanda)
 
 ## Profile
-Full-stack developer turning manual and fragmented workflows into production web systems for education, connectivity, healthcare and mining. Built digital admissions with anonymous grading, online internet-plan purchases linked to internal operations, and hiring flows with local payments. I take projects from requirements and database design through deployment. Open to remote software engineering opportunities.
-
-## Professional experience
-Independent Software Developer · Angola / Remote
-- ISP-Bié — Replaced paper-based entrance-exam steps with a digital admissions workflow spanning applications, payment checks, document review, room assignment and results. Anonymous grading and audit logs make decisions traceable across seven staff roles.
-- AngolWifi — Built an online store with local EMIS GPO payments and connected it by API to a separate management system. Customers can buy plans and vouchers online; staff can manage clients, support, expiry alerts and MikroTik operations in the internal system.
-- AMIS — Turned a static brochure site into a multilingual platform where staff can publish courses and equipment updates and handle enquiries through a role-separated commercial inbox, without relying on a developer for routine content changes.
-- MedFreela — Built a hiring-to-payment flow with shift scheduling, role-based access and local payments so healthcare institutions can find and contract freelance professionals through a platform designed for Angola.
-- 24h Remoto — Built proposal, escrow, dispute and local payment workflows so Angolan clients and freelancers can negotiate, pay and deliver remote work through a structured process.
+Computer engineer focused on web platforms for operational workflows. I build with Laravel, React/Next.js and PostgreSQL and take projects through Linux production deployment. I digitized paper-based admissions and build systems for local payments and business operations.
 
 ## Technical skills
-PHP · Laravel · JavaScript · TypeScript · React · Next.js · PostgreSQL · REST APIs · Linux · Nginx · Git
+Backend: PHP · Laravel · REST APIs
+Frontend: TypeScript · JavaScript · React · Next.js
+Data and infrastructure: PostgreSQL · Linux · Nginx · Git
+
+## Professional experience
+Independent Software Developer · Angola / Remote · Nov 2025 — present
+- Design and deliver web platforms end to end, from requirements and database design to interfaces, integrations and production deployment.
+
+## Selected projects
+- [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 · Laravel/PHP — Built a multilingual platform for a mining consultancy. Staff can update courses and equipment and handle commercial enquiries in areas with separate permissions.
+- [24h Remoto](https://www.fernandagoncalves.dev/projects/24horas) · 2026 · Laravel/Livewire — Built proposals, escrow payments and dispute resolution, giving clients and freelancers a structured way to negotiate and transact remotely with payment protection.
+- [AngolWifi — store](https://www.fernandagoncalves.dev/projects/angolawifi) and [management](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2024 · Laravel/SQLite + PostgreSQL — Connected the EMIS GPO payment store to the internal system. Customers can buy plans and vouchers online; staff manage support, expiry alerts and MikroTik operations.
+- [MedFreela](https://www.fernandagoncalves.dev/projects/medfreela) · 2024 · Next.js/TypeScript — Built hiring with shift scheduling, role-based access and local payments so institutions in Angola can find, schedule and pay freelance healthcare professionals.
+- [ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 · Laravel/PHP — Added online admissions to the institutional site so eligible candidates can apply from anywhere. Replacing printed forms reduced paper and ink costs; anonymous grading and audit logs provide traceability across seven staff roles.
 
 ## Education
-Licenciatura em Engenharia Informática, Instituto Superior Politécnico do Bié. Degree conferred on 16 October 2025.
+Bachelor's degree in Computer Engineering, Instituto Superior Politécnico do Bié · 2025
 
 ## Languages
-Portuguese · English
+Portuguese — fluent · English — professional working proficiency
