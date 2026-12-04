@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink, LockKeyhole, ArrowRight } from "lucide-react";
 import type { Project } from "@/types";
+import { projectCardSummaries } from "@/data/projectCardSummaries";
 import { useTranslation } from "@/i18n/LanguageContext";
 
 function GithubIcon({ className }: { className?: string }) {
@@ -44,9 +45,10 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project, priority = false }: ProjectCardProps) {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const gradient = projectGradients[project.id] ?? "from-stone-900/60 via-surface-card to-surface-card";
   const accent = projectAccent[project.id] ?? "#F59E0B";
+  const summary = projectCardSummaries[project.id]?.[lang] ?? project.description;
 
   return (
     <article className="group relative flex flex-col h-full rounded-2xl border border-border bg-surface-card overflow-hidden hover:border-primary/50 transition-all duration-300 hover:-translate-y-1 cursor-pointer">
@@ -122,23 +124,11 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
         <h3 className="text-lg font-bold text-text group-hover:text-primary transition-colors">
           {project.name}
         </h3>
-        <p className="text-xs font-mono mt-0.5 mb-3 text-primary">{project.tagline}</p>
+        <p className="mt-3 text-sm text-muted leading-relaxed line-clamp-3 flex-1">{summary}</p>
 
-        <p className="text-sm text-muted leading-relaxed line-clamp-3">{project.description}</p>
-
-        {/* Highlights */}
-        <ul className="mt-4 space-y-1 flex-1">
-          {project.highlights.slice(0, 3).map((h) => (
-            <li key={h} className="flex items-start gap-2 text-xs text-muted">
-              <span className="text-primary mt-0.5">▸</span>
-              {h}
-            </li>
-          ))}
-        </ul>
-
-        {/* Stack */}
-        <div className="mt-4 flex flex-wrap gap-1.5">
-          {project.stack.map((tech) => (
+        {/* The full stack and contribution remain on the case-study page. */}
+        <div className="mt-5 flex flex-wrap gap-1.5">
+          {project.stack.slice(0, 4).map((tech) => (
             <span
               key={tech}
               className="text-xs px-2 py-0.5 rounded font-mono bg-surface-light border border-border text-muted"
@@ -146,13 +136,12 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
               {tech}
             </span>
           ))}
+          {project.stack.length > 4 && (
+            <span className="text-xs px-2 py-0.5 rounded font-mono text-muted">
+              +{project.stack.length - 4}
+            </span>
+          )}
         </div>
-
-        {/* Role */}
-        <p className="mt-4 text-xs text-muted border-t border-border pt-3">
-          <span className="text-secondary font-medium">Role: </span>
-          {project.role}
-        </p>
 
         {/* Footer: links + "View details" indicator */}
         <div className="mt-4 pt-3 border-t border-border flex items-center justify-between relative z-10 pointer-events-none">
