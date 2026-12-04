@@ -269,14 +269,15 @@ export const projects: Project[] = [
   {
     id: "amis",
     name: "AMIS",
-    tagline: "Corporate platform for an Angolan mining consultancy",
+    tagline: "Multilingual platform launched with an Angolan mining consultancy",
     description:
-      "Corporate web platform for an Angolan mining consultancy and training company. Visitors can explore services, equipment and courses, then send contact or quotation requests. Staff manage content and messages through role-based back-office areas.",
+      "Digital platform launched with AMIS, a new mining consultancy and training company co-founded by Fernanda. Visitors can explore services, equipment and courses in Portuguese, English and French and send contact or quotation requests. The platform includes separate administration and commercial inbox areas.",
     problem:
-      "A static brochure site couldn't keep up with a business that needed to publish new courses, toggle equipment availability, and curate client testimonials on its own. The company needed a self-service, multilingual (PT/EN/FR) platform that felt credible to prospective clients while giving the non-technical operations team full control over content.",
-    role: "Designed and built: architecture, backend, admin CRUD panel, multilingual content system, and production deploy.",
+      "As a newly founded company, AMIS needed a multilingual online presence from launch to present its services, equipment and courses, receive enquiries and give administrative and commercial users appropriate access.",
+    role: "Co-founder. Designed and built the initial digital platform: architecture, backend, content administration, multilingual system and production deployment.",
     stack: ["Laravel 13", "PHP 8.4", "Blade", "Alpine.js", "Tailwind CSS 4", "Vite", "PHPUnit"],
     highlights: [
+      "Platform launched with the company, with content in Portuguese, English and French and separate administration and commercial areas",
       "Custom column-based i18n (no translation package) — translatable models store _en/_fr sibling columns resolved through Eloquent accessors with automatic fallback to Portuguese",
       "Separate administration and commercial inbox roles, with distinct access controls",
       "Open-redirect hardening on the locale switcher — the Referer host is validated against the app URL before redirecting back",

@@ -13,11 +13,13 @@ Frontend: TypeScript · JavaScript · React · Next.js
 Data and infrastructure: PostgreSQL · Linux · Nginx · Git
 
 ## Professional experience
+Co-founder and platform developer · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — present
+- Co-founded the company and built its Portuguese, English and French platform for services, equipment and courses from launch, with separate administration and commercial enquiry areas.
+
 Independent Software Developer · Angola / Remote · Nov 2025 — present
 - Design and deliver web platforms end to end, from requirements and database design to interfaces, integrations and production deployment.
 
 ## Selected projects
-- [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 · Laravel/PHP — Built a multilingual platform for a mining consultancy. Staff can update courses and equipment and handle commercial enquiries in areas with separate permissions.
 - [24h Remoto](https://www.fernandagoncalves.dev/projects/24horas) · 2026 · Laravel/Livewire — Built proposals, escrow payments and dispute resolution, giving clients and freelancers a structured way to negotiate and transact remotely with payment protection.
 - [AngolWifi — store](https://www.fernandagoncalves.dev/projects/angolawifi) and [management](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2024 · Laravel/SQLite + PostgreSQL — Unified customer and plan management in one technician interface. The store activates plans after confirmed payment without WhatsApp receipts. Alerts for plans expiring in five days or already overdue and MikroTik deactivation replace manual follow-up.
 - [MedFreela](https://www.fernandagoncalves.dev/projects/medfreela) · 2024 · Next.js/TypeScript — Built hiring with shift scheduling, role-based access and local payments so institutions in Angola can find, schedule and pay freelance healthcare professionals.

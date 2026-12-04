@@ -42,7 +42,7 @@ export interface ExperienceItem {
   id: string;
   title: Record<Language, string>;
   company: string;
-  type: "full-time" | "freelance" | "contract" | "education";
+  type: "full-time" | "freelance" | "contract" | "founder" | "education";
   startDate: string;
   endDate: string;
   location: string;

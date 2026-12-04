@@ -2,6 +2,34 @@ import type { ExperienceItem } from "@/types";
 
 export const experience: ExperienceItem[] = [
   {
+    id: "amis-cofounder",
+    title: {
+      en: "Co-founder & Platform Developer",
+      pt: "Cofundadora e Desenvolvedora da Plataforma",
+      fr: "Cofondatrice et Développeuse de la Plateforme",
+    },
+    company: "AMIS",
+    type: "founder",
+    startDate: "2026",
+    endDate: "Present",
+    location: "Angola",
+    responsibilities: {
+      en: [
+        "Co-founded the company and built its multilingual digital platform for services, equipment and courses from launch",
+        "Created separate administration and commercial inbox areas with role-based access",
+      ],
+      pt: [
+        "Cofundei a empresa e desenvolvi desde o lançamento a sua plataforma multilingue para serviços, equipamentos e cursos",
+        "Criei áreas separadas de administração e caixa comercial com acesso por perfil",
+      ],
+      fr: [
+        "Cofondé l'entreprise et développé dès son lancement sa plateforme multilingue pour les services, les équipements et les formations",
+        "Créé des espaces distincts pour l'administration et les demandes commerciales, avec accès selon le rôle",
+      ],
+    },
+    technologies: ["Laravel", "PHP", "Blade", "Alpine.js", "Tailwind CSS"],
+  },
+  {
     id: "freelance",
     title: {
       en: "Full Stack Developer",
@@ -10,7 +38,7 @@ export const experience: ExperienceItem[] = [
     },
     company: "Freelance",
     type: "freelance",
-    startDate: "",
+    startDate: "Nov 2025",
     endDate: "Present",
     location: "Remote · Angola",
     responsibilities: {

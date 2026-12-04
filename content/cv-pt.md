@@ -13,11 +13,13 @@ Frontend: TypeScript · JavaScript · React · Next.js
 Dados e infraestrutura: PostgreSQL · Linux · Nginx · Git
 
 ## Experiência profissional
+Cofundadora e desenvolvedora da plataforma · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — presente
+- Cofundei a empresa e desenvolvi desde o lançamento a plataforma em português, inglês e francês para serviços, equipamentos e cursos, com áreas separadas de administração e pedidos comerciais.
+
 Desenvolvedora de Software Independente · Angola / Remoto · nov. 2025 — presente
 - Concebo e entrego plataformas web de ponta a ponta, do levantamento de requisitos e desenho da base de dados às interfaces, integrações e publicação em produção.
 
 ## Projetos selecionados
-- [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 · Laravel/PHP — Criei uma plataforma multilingue para uma consultora mineira. A equipa passou a poder atualizar cursos e equipamentos e tratar pedidos comerciais em áreas com permissões separadas.
 - [24h Remoto](https://www.fernandagoncalves.dev/projects/24horas) · 2026 · Laravel/Livewire — Desenvolvi propostas, pagamentos protegidos e resolução de disputas, dando a clientes e freelancers um processo para negociar e transacionar remotamente com proteção de pagamento.
 - [AngolWifi — loja](https://www.fernandagoncalves.dev/projects/angolawifi) e [gestão](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2024 · Laravel/SQLite + PostgreSQL — Consolidei clientes e planos numa interface para técnicos. A loja ativa o plano após pagamento confirmado, sem comprovativos por WhatsApp. Alertas para planos a vencer em cinco dias ou já vencidos e a desativação via MikroTik substituem tarefas manuais.
 - [MedFreela](https://www.fernandagoncalves.dev/projects/medfreela) · 2024 · Next.js/TypeScript — Desenvolvi contratação com marcação de turnos, acesso por perfil e pagamentos locais para que instituições em Angola possam encontrar, agendar e pagar profissionais de saúde independentes.

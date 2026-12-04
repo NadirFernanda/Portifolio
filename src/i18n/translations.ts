@@ -69,10 +69,12 @@ export interface Translations {
   experience: {
     label: string;
     title: string;
+    present: string;
     types: {
       "full-time": string;
       freelance: string;
       contract: string;
+      founder: string;
       education: string;
     };
   };
@@ -199,10 +201,12 @@ export const translations: Record<Language, Translations> = {
     experience: {
       label: "Experience",
       title: "Professional Background",
+      present: "Present",
       types: {
         "full-time": "Full-time",
         freelance: "Freelance",
         contract: "Contract",
+        founder: "Founder",
         education: "Education",
       },
     },
@@ -329,10 +333,12 @@ export const translations: Record<Language, Translations> = {
     experience: {
       label: "Experiência",
       title: "Histórico Profissional",
+      present: "Presente",
       types: {
         "full-time": "Tempo Integral",
         freelance: "Freelance",
         contract: "Contrato",
+        founder: "Fundadora",
         education: "Formação",
       },
     },
@@ -459,10 +465,12 @@ export const translations: Record<Language, Translations> = {
     experience: {
       label: "Expérience",
       title: "Parcours professionnel",
+      present: "Présent",
       types: {
         "full-time": "Temps plein",
         freelance: "Freelance",
         contract: "Contrat",
+        founder: "Fondatrice",
         education: "Formation",
       },
     },
