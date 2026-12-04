@@ -56,7 +56,7 @@ export function ProjectCard({ project: baseProject, priority = false }: ProjectC
     <article className="group relative flex flex-col h-full rounded-2xl border border-border bg-surface-card overflow-hidden hover:border-primary/50 transition-all duration-300 hover:-translate-y-1 cursor-pointer">
       {/* Stretched link — covers the whole card except footer buttons */}
       <Link
-        href={`/projects/${project.id}`}
+        href={`/${lang}/projects/${project.id}`}
         className="absolute inset-0 z-0 rounded-2xl"
         aria-label={`${t.projects.viewDetails}: ${project.name}`}
       />

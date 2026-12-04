@@ -22,8 +22,9 @@ export function Navbar({ showTestimonials }: { showTestimonials: boolean }) {
   const activeSection = useScrollSpy(NAV_IDS);
   const { lang, setLang, t } = useTranslation();
   const pathname = usePathname();
-  const isHome = pathname === "/";
-  const href = (id: string) => isHome ? `#${id}` : `/#${id}`;
+  const isHome = pathname === `/${lang}`;
+  const highlightedSection = isHome ? activeSection : pathname.startsWith(`/${lang}/projects`) ? "projects" : "";
+  const href = (id: string) => isHome ? `#${id}` : `/${lang}#${id}`;
 
   const navLinks = [
     { id: "home", label: t.nav.home },
@@ -74,7 +75,7 @@ export function Navbar({ showTestimonials }: { showTestimonials: boolean }) {
                 href={href(link.id)}
                 className={cn(
                   "px-3 py-1.5 rounded-lg text-sm font-medium transition-all duration-200",
-                  activeSection === link.id
+                  highlightedSection === link.id
                     ? "text-primary bg-primary/10"
                     : "text-muted hover:text-text hover:bg-surface-light"
                 )}
@@ -135,7 +136,7 @@ export function Navbar({ showTestimonials }: { showTestimonials: boolean }) {
                   onClick={() => setMenuOpen(false)}
                   className={cn(
                     "block px-3 py-2.5 rounded-lg text-sm font-medium transition-colors",
-                    activeSection === link.id
+                    highlightedSection === link.id
                       ? "text-primary bg-primary/10"
                       : "text-muted hover:text-text hover:bg-surface-light"
                   )}
@@ -160,7 +161,7 @@ export function Navbar({ showTestimonials }: { showTestimonials: boolean }) {
             {LANGUAGES.map((l) => (
               <button
                 key={l.code}
-                onClick={() => setLang(l.code)}
+                onClick={() => { setMenuOpen(false); setLang(l.code); }}
                 className={cn(
                   "font-mono text-sm font-medium transition-colors",
                   lang === l.code ? "text-primary" : "text-muted/60 hover:text-muted"

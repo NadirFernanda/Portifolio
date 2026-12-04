@@ -9,6 +9,7 @@ import type { Project } from "@/types";
 import { projects } from "@/data/projects";
 import { localizeProject } from "@/data/projectDetailCopy";
 import { useTranslation } from "@/i18n/LanguageContext";
+import { pageCopy } from "@/i18n/pageCopy";
 
 function GithubIcon({ className }: { className?: string }) {
   return (
@@ -30,7 +31,7 @@ function OtherProjectCard({ project: baseProject }: { project: Project }) {
 
   return (
     <Link
-      href={`/projects/${project.id}`}
+      href={`/${lang}/projects/${project.id}`}
       className="group flex gap-4 p-4 rounded-2xl border border-border bg-surface-card hover:border-primary/40 hover:-translate-y-0.5 transition-all duration-300"
     >
       {project.images.thumbnail && (
@@ -104,7 +105,7 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
           {/* Back link */}
           <motion.div {...fadeUp(0)}>
             <Link
-              href="/#projects"
+              href={`/${lang}#projects`}
               className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-primary transition-colors mb-10 font-medium"
             >
               {pd.back}
@@ -133,14 +134,14 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
                 <div className="absolute inset-0 bg-gradient-to-t from-surface-card/80 via-transparent to-surface-card/40" />
                 {/* Actual sharp screenshot */}
                 <div className="absolute inset-0 flex items-center justify-center p-4">
-                  <div className="relative h-full w-full">
+                  <div className={project.id === "medfreela" ? "relative mx-auto h-full w-full max-w-[420px]" : "relative h-full w-full"}>
                     <Image
                       src={screenshots[0]}
                       alt={`${project.name} — ${pd.screenshot}`}
                       fill
                       priority
                       quality={90}
-                      className="object-contain transition-transform duration-500 group-hover:scale-[1.02] drop-shadow-2xl"
+                      className={`${project.id === "medfreela" ? "object-cover object-top" : "object-contain"} transition-transform duration-500 group-hover:scale-[1.02] drop-shadow-2xl`}
                       sizes="(max-width: 768px) 100vw, 1024px"
                     />
                   </div>
@@ -176,6 +177,35 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
           <motion.p {...fadeUp(0.22)} className="text-muted leading-relaxed text-base mb-12 max-w-3xl">
             {project.description}
           </motion.p>
+
+          {project.id === "medfreela" && screenshots[1] && (
+            <motion.section {...fadeUp(0.25)} className="mb-14 grid gap-8 rounded-2xl border border-border bg-surface-card p-6 lg:grid-cols-2 lg:items-center lg:p-8">
+              <div>
+                <span className="text-xs font-mono font-semibold uppercase tracking-[0.2em] text-primary">{pageCopy[lang].medfreelaInside}</span>
+                <h2 className="mt-3 text-2xl font-bold text-text">{pageCopy[lang].medfreelaScreenTitle}</h2>
+                <p className="mt-4 text-sm leading-relaxed text-muted">{pageCopy[lang].medfreelaScreenDescription}</p>
+                <ul className="mt-5 space-y-3">
+                  {pageCopy[lang].medfreelaScreenPoints.map((point) => (
+                    <li key={point} className="flex gap-2 text-sm text-muted"><span className="text-primary">▸</span>{point}</li>
+                  ))}
+                </ul>
+              </div>
+              <button
+                type="button"
+                onClick={() => setLightboxIndex(1)}
+                className="relative h-[440px] overflow-hidden rounded-xl border border-border bg-surface-light text-left sm:h-[580px]"
+                aria-label={pageCopy[lang].medfreelaOpenImage}
+              >
+                <Image
+                  src={screenshots[1]}
+                  alt={pageCopy[lang].medfreelaScreenTitle}
+                  fill
+                  className="object-cover object-top transition-transform duration-300 hover:scale-[1.02]"
+                  sizes="(max-width: 1024px) 100vw, 460px"
+                />
+              </button>
+            </motion.section>
+          )}
 
           {/* Two-column detail */}
           <motion.div {...fadeUp(0.28)} className="grid grid-cols-1 lg:grid-cols-5 gap-8 mb-16">
@@ -321,7 +351,7 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
             className="grid grid-cols-2 gap-4 border-t border-border pt-8"
           >
             <Link
-              href={`/projects/${prevProject.id}`}
+              href={`/${lang}/projects/${prevProject.id}`}
               className="group flex flex-col gap-1.5 p-4 rounded-2xl border border-border bg-surface-card hover:border-primary/40 transition-all duration-300"
             >
               <span className="inline-flex items-center gap-1 text-xs text-muted group-hover:text-primary transition-colors">
@@ -334,7 +364,7 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
             </Link>
 
             <Link
-              href={`/projects/${nextProject.id}`}
+              href={`/${lang}/projects/${nextProject.id}`}
               className="group flex flex-col items-end gap-1.5 p-4 rounded-2xl border border-border bg-surface-card hover:border-primary/40 transition-all duration-300"
             >
               <span className="inline-flex items-center gap-1 text-xs text-muted group-hover:text-primary transition-colors">

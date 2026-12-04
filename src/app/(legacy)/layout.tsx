@@ -5,7 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { LanguageProvider } from "@/i18n/LanguageContext";
 import { Navbar } from "@/components/layout/Navbar";
 import { showTestimonials } from "@/lib/server/testimonialFeature";
-import "./globals.css";
+import "@/app/globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

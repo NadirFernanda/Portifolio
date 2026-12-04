@@ -17,17 +17,17 @@ Docente universitária · Instituto Superior Politécnico do Bié · dez. 2026 �
 - Aprovada em concurso público em junho de 2026, iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei.
 - Leciono Redes de Computadores e Estrutura de Dados.
 
-Cofundadora e desenvolvedora da plataforma · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — presente
+Cofundadora e desenvolvedora da plataforma · [AMIS](https://www.fernandagoncalves.dev/pt/projects/amis) · 2026 — presente
 - Lancei a plataforma da empresa em português, inglês e francês, com caixas separadas para administração e pedidos comerciais.
 
 Desenvolvedora de Software Independente · Angola / Remoto · nov. 2025 — presente
 - Entrego plataformas em produção para saúde, ensino, conectividade e serviços online, dos requisitos e modelos de dados à publicação.
 
 ## Projetos selecionados
-- [24h Remoto](https://www.fernandagoncalves.dev/projects/24horas) · 2026 · Laravel/Livewire — Reuni propostas, pagamentos protegidos e resolução de disputas num processo para clientes e freelancers trabalharem remotamente.
-- [AngolWifi — loja](https://www.fernandagoncalves.dev/projects/angolawifi) e [gestão](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2025 · Laravel/SQLite + PostgreSQL — Pagamentos confirmados ativam planos sem comprovativos por WhatsApp nem verificações manuais. A loja vendeu mais de 70 vouchers em duas semanas. Uma área reúne clientes e planos para os técnicos, com alertas cinco dias antes do vencimento e suspensão via MikroTik.
-- [MedFreela](https://www.fernandagoncalves.dev/projects/medfreela) · 2025 · Next.js/TypeScript — Passei a contratação de turnos na saúde do WhatsApp para uma plataforma com candidaturas, revisão de credenciais e agendamento; as instituições comparam candidatos e acompanham o estado dos pagamentos.
-- [ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 · Laravel/PHP — Digitalizei as candidaturas; em 2026/2027, a plataforma geriu 6.610 candidaturas. A correção anónima e a auditoria dão rastreabilidade ao processo em sete perfis de funcionários.
+- [24h Remoto](https://www.fernandagoncalves.dev/pt/projects/24horas) · 2026 · Laravel/Livewire — Reuni propostas, pagamentos protegidos e resolução de disputas num processo para clientes e freelancers trabalharem remotamente.
+- [AngolWifi — loja](https://www.fernandagoncalves.dev/pt/projects/angolawifi) e [gestão](https://www.fernandagoncalves.dev/pt/projects/angolawifi-management) · 2025 · Laravel/SQLite + PostgreSQL — Pagamentos confirmados ativam planos sem comprovativos por WhatsApp nem verificações manuais. A loja vendeu mais de 70 vouchers em duas semanas. Uma área reúne clientes e planos para os técnicos, com alertas cinco dias antes do vencimento e suspensão via MikroTik.
+- [MedFreela](https://www.fernandagoncalves.dev/pt/projects/medfreela) · 2025 · Next.js/TypeScript — Passei a contratação de turnos na saúde do WhatsApp para uma plataforma com candidaturas, revisão de credenciais e agendamento; as instituições comparam candidatos e acompanham o estado dos pagamentos.
+- [ISP-Bié](https://www.fernandagoncalves.dev/pt/projects/isp-bie) · 2023 · Laravel/PHP — Digitalizei as candidaturas; em 2026/2027, a plataforma geriu 6.610 candidaturas. A correção anónima e a auditoria dão rastreabilidade ao processo em sete perfis de funcionários.
 
 ## Formação
 Licenciatura em Engenharia Informática, Instituto Superior Politécnico do Bié · 2025

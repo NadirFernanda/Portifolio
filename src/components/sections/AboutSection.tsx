@@ -4,14 +4,14 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { person } from "@/data/person";
-import { featuredProjects } from "@/data/projects";
+import { projects } from "@/data/projects";
 import { useTranslation } from "@/i18n/LanguageContext";
 
 export function AboutSection() {
   const { t } = useTranslation();
 
   const stats = [
-    { label: t.about.statsProjects, value: `${featuredProjects.length}`, color: "text-secondary" },
+    { label: t.about.statsProjects, value: `${projects.length}`, color: "text-secondary" },
     { label: t.about.statsLanguages, value: "PT · EN · FR", color: "text-primary" },
     { label: t.about.statsLocation, value: "UTC+1", color: "text-primary-light" },
   ];

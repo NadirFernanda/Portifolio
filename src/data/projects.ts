@@ -160,7 +160,7 @@ export const projects: Project[] = [
       github: "https://github.com/NadirFernanda/Portifolio",
     },
     status: "production",
-    featured: true,
+    featured: false,
     year: 2025,
   },
   {
@@ -186,7 +186,7 @@ export const projects: Project[] = [
     },
     links: {},
     status: "production",
-    featured: true,
+    featured: false,
     year: 2024,
   },
   {
@@ -227,7 +227,7 @@ export const projects: Project[] = [
     },
     links: {},
     status: "production",
-    featured: true,
+    featured: false,
     year: 2025,
   },
   {
@@ -300,7 +300,7 @@ export const projects: Project[] = [
       demo: "https://amis.ao",
     },
     status: "production",
-    featured: true,
+    featured: false,
     year: 2026,
   },
   {
@@ -341,7 +341,7 @@ export const projects: Project[] = [
     },
     links: {},
     status: "private",
-    featured: true,
+    featured: false,
     year: 2026,
   },
 ];

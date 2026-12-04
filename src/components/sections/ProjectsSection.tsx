@@ -1,13 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { featuredProjects } from "@/data/projects";
 import { useTranslation } from "@/i18n/LanguageContext";
+import { pageCopy } from "@/i18n/pageCopy";
 
 export function ProjectsSection() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
 
   return (
     <section id="projects" className="py-24 px-4 bg-surface-light/30">
@@ -31,6 +33,15 @@ export function ProjectsSection() {
               <ProjectCard project={project} priority={i === 0} />
             </motion.div>
           ))}
+        </div>
+
+        <div className="mt-10 text-center">
+          <Link
+            href={`/${lang}/projects`}
+            className="inline-flex items-center justify-center rounded-xl border border-primary/50 px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/10"
+          >
+            {pageCopy[lang].viewAllProjects}
+          </Link>
         </div>
 
         {/* Closing CTA */}
