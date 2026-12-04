@@ -69,6 +69,7 @@ export const projects: Project[] = [
       "PHP-FPM",
     ],
     highlights: [
+      "More than 70 vouchers sold through the online store",
       "Confirmed store payment triggers automatic plan activation in the separate management system",
       "Customers no longer need to send receipts through WhatsApp or wait for a technician to activate service",
       "EMIS GPO integration through a hosted payment flow, keeping card entry outside the application",
@@ -94,7 +95,7 @@ export const projects: Project[] = [
     name: "ISP-Bié",
     tagline: "Institutional platform & entrance-exam admissions system for a higher-education institute",
     description:
-      "Institutional website and admissions system for Instituto Superior Politécnico do Bié, a higher-education institute in Angola. Serves the public (courses, news, alumni portal, scientific journal, open tenders) and internal staff across seven distinct roles who run the entire entrance-exam pipeline — application intake, payment confirmation, document review and signing, exam room assignment, anonymized grading, and results.",
+      "Institutional website and admissions system for Instituto Superior Politécnico do Bié, a higher-education institute in Angola. Serves the public (courses, news, alumni portal, scientific journal, open tenders) and internal staff across seven distinct roles who run the entire entrance-exam pipeline — application intake, payment confirmation, document review and signing, exam room assignment, anonymized grading, and results. The platform managed 6,610 applications in the 2026/27 academic year.",
     problem:
       "Entrance-exam admissions were run on paper, with no way to guarantee grading integrity. Professors needed to grade without seeing who they were grading, and every step of the bureaucratic approval chain needed to be logged and auditable across legally distinct actors (Secretaria, DAAC, Técnico, Subcomissões, Presidência).",
     role: "Designed and built: information architecture, backend, admissions/grading workflow design, WhatsApp integration, PDF generation, server configuration, and production deploy.",
@@ -112,6 +113,7 @@ export const projects: Project[] = [
       "Pest",
     ],
     highlights: [
+      "6,610 applications managed entirely through the platform in the 2026/27 academic year",
       "Custom-built role/permission system — normalizes Portuguese role names (accents, casing, typos) so roles like \"Sub. Correcção\" reliably match internally, with partial matching for sub-roles",
       "Anonymized grading pipeline: professors see only an exam code and grade form, never candidate identity — enforced at the query layer, not just hidden in the UI",
       "Self-hosted WhatsApp integration (Evolution API) with a custom Angolan phone-number normalizer, delivery tracking, and a retry queue for failed notifications",

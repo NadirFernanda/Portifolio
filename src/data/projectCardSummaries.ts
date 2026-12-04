@@ -7,14 +7,14 @@ export const projectCardSummaries: Record<string, Record<Language, string>> = {
     fr: "Le recrutement pour les gardes est passé de WhatsApp à un parcours réunissant candidatures, vérification des dossiers et planification.",
   },
   angolawifi: {
-    en: "Confirmed online payments activate internet plans automatically, without WhatsApp receipts or manual technician checks.",
-    pt: "Os pagamentos online confirmados ativam os planos automaticamente, sem comprovativos por WhatsApp nem verificação manual.",
-    fr: "Les paiements en ligne confirmés activent les forfaits automatiquement, sans justificatif WhatsApp ni vérification manuelle.",
+    en: "More than 70 vouchers sold online. Confirmed plan payments activate service without WhatsApp receipts or manual checks.",
+    pt: "A loja vendeu mais de 70 vouchers. Pagamentos de planos confirmados ativam o serviço sem comprovativos por WhatsApp.",
+    fr: "Plus de 70 bons ont été vendus en ligne. Les paiements confirmés activent les forfaits sans justificatif WhatsApp.",
   },
   "isp-bie": {
-    en: "Paper admissions became an online process with anonymous grading and an audit trail across seven staff roles.",
-    pt: "As candidaturas em papel passaram para um processo online, com correção anónima e auditoria para sete perfis de funcionários.",
-    fr: "Les candidatures papier ont été numérisées, avec correction anonyme et traçabilité pour sept profils du personnel.",
+    en: "6,610 applications managed in 2026/27 through online admissions with anonymous grading and audit trails.",
+    pt: "6.610 candidaturas geridas pela plataforma em 2026/2027, com correção anónima e auditoria.",
+    fr: "6 610 candidatures gérées par la plateforme en 2026/2027, avec correction anonyme et traçabilité.",
   },
   portfolio: {
     en: "Project case studies and a working contact form bring my experience together in one multilingual portfolio.",

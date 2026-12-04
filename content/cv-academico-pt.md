@@ -13,7 +13,7 @@ Docente Universitária · Instituto Superior Politécnico do Bié · dez. 2026 �
 - Leciono Redes de Computadores e Estrutura de Dados.
 
 ## Projetos para o ensino superior
-- [Plataforma institucional e candidaturas do ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 — Digitalizei as candidaturas ao exame de acesso, antes feitas em papel. A correção anónima e os registos de auditoria dão rastreabilidade ao processo em sete perfis de funcionários.
+- [Plataforma institucional e candidaturas do ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 — Digitalizei as candidaturas ao exame de acesso; em 2026/2027, a plataforma geriu 6.610 candidaturas. A correção anónima e os registos de auditoria dão rastreabilidade ao processo em sete perfis de funcionários.
 - [Sistema de faturação do ISP-Bié](https://www.fernandagoncalves.dev/projects/ispbie-billing) · 2024 — Desenvolvi um sistema interno para emissão de faturas, acompanhamento de pagamentos e relatórios financeiros.
 
 ## Experiência profissional complementar

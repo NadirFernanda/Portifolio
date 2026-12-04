@@ -25,9 +25,9 @@ Independent Software Developer · Angola / Remote · Nov 2025 — present
 
 ## Selected projects
 - [24h Remoto](https://www.fernandagoncalves.dev/projects/24horas) · 2026 · Laravel/Livewire — Brought proposals, protected payments and dispute resolution into one workflow for remote clients and freelancers.
-- [AngolWifi — store](https://www.fernandagoncalves.dev/projects/angolawifi) and [management](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2025 · Laravel/SQLite + PostgreSQL — Confirmed payments trigger plan activation without WhatsApp receipts or manual checks. One technician workspace manages customers and plans, with five-day expiry alerts and MikroTik suspension.
+- [AngolWifi — store](https://www.fernandagoncalves.dev/projects/angolawifi) and [management](https://www.fernandagoncalves.dev/projects/angolawifi-management) · 2025 · Laravel/SQLite + PostgreSQL — Confirmed payments trigger plan activation without WhatsApp receipts or manual checks. The online store sold more than 70 vouchers. One technician workspace manages customers and plans, with five-day expiry alerts and MikroTik suspension.
 - [MedFreela](https://www.fernandagoncalves.dev/projects/medfreela) · 2025 · Next.js/TypeScript — Moved healthcare shift hiring from WhatsApp to applications, credential review and scheduling in one platform; institutions can compare candidates and track payment status.
-- [ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 · Laravel/PHP — Digitized paper admissions and enabled anonymous grading across seven staff roles; audit logs make each step traceable and online applications reduce paper and ink use.
+- [ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 · Laravel/PHP — Digitized admissions; the platform managed 6,610 applications in 2026/27. Anonymous grading and audit logs trace decisions across seven staff roles.
 
 ## Education
 Bachelor's degree in Computer Engineering, Instituto Superior Politécnico do Bié · 2025
