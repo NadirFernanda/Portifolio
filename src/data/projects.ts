@@ -4,12 +4,12 @@ export const projects: Project[] = [
   {
     id: "medfreela",
     name: "MedFreela",
-    tagline: "Healthcare shift hiring, from posting to protected payment",
+    tagline: "Healthcare shift hiring and scheduling in one platform",
     description:
-      "MedFreela turns healthcare shift hiring that was coordinated in a WhatsApp group into a structured platform. Clinics can publish shifts with specialty, schedule, location, pay and equipment; verified professionals can find opportunities and apply; institutions can review applications and select a candidate. Scheduling, local payments through Multicaixa Express, professional earnings and administration are handled in the same product.",
+      "MedFreela organizes healthcare shifts previously coordinated in a WhatsApp group. Clinics publish opportunities with specialty, schedule, pay and equipment; professionals submit credentials for review, find shifts and apply; institutions review applications and choose candidates. The platform also tracks payment status, professional earnings and consulting-room reservations.",
     problem:
-      "Healthcare institutions and professionals coordinated shifts in a WhatsApp group. Opportunities and replies were mixed into chat messages rather than organized by shift, applicant and decision. A dedicated workflow was needed for eligibility checks, scheduling, local payments and visibility into each application.",
-    role: "Designed and built by me — database schema, server actions, frontend, custom payment logic, Angolan BI validation, Linux server configuration, and production deploy — bringing in contractors when the scope called for it.",
+      "Healthcare institutions and professionals coordinated shifts in a WhatsApp group. Opportunities and replies were mixed into chat messages rather than organized by shift, applicant and decision. A dedicated workflow was needed for credential review, scheduling, payment tracking and visibility into each application.",
+    role: "Designed and developed the database schema, frontend, role-based workflows, document review, payment tracking and administration, and configured the Linux deployment.",
     stack: [
       "Next.js 16",
       "React 19",
@@ -27,23 +27,18 @@ export const projects: Project[] = [
       "Institutions publish a shift with specialty, date, location, remuneration and equipment so professionals can assess the opportunity before applying",
       "Verified professionals browse shifts, apply in the platform and see whether an application was selected",
       "Institutions review applications and select a professional in a structured workflow instead of coordinating the decision in a WhatsApp group",
-      "Shift scheduling, protected local payment through Multicaixa Express and an earnings dashboard connect hiring with payment",
+      "Shift scheduling, manual bank-transfer verification and an earnings dashboard connect hiring with payment tracking",
       "Consulting-room owners can list available hours and declared equipment for hourly use",
-      "Custom escrow payment system — no Stripe, built for Multicaixa Express and TPA",
       "Angolan BI number validation (9 digits + 2 letters + 1 digit) implemented from scratch",
       "Server-side rate limiting with Redis to block brute-force on auth routes",
       "Role-based access: healthcare institutions, freelance professionals, and admins",
       "Image upload pipeline with sharp — resizes and converts to WebP server-side",
-      "Zod schema validation on all server actions before any database write",
+      "Server-side validation of critical inputs before database writes",
       "PM2 process manager with separate cron worker — survives crashes in production",
     ],
     images: {
-      thumbnail: "/images/projects/medfreela/medfreela.ao_.png",
-      screenshots: [
-        "/images/projects/medfreela/medfreela.ao_.png",
-        "/images/projects/medfreela/medfreela.ao_login.png",
-        "/images/projects/medfreela/medfreela.ao_candidatura.png",
-      ],
+      thumbnail: "/images/projects/medfreela/medfreela.ao_login.png",
+      screenshots: ["/images/projects/medfreela/medfreela.ao_login.png"],
     },
     links: {
       demo: "https://medfreela.ao",
