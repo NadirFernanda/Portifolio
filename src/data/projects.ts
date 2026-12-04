@@ -300,7 +300,7 @@ export const projects: Project[] = [
       demo: "https://amis.ao",
     },
     status: "production",
-    featured: false,
+    featured: true,
     year: 2026,
   },
   {
@@ -341,7 +341,7 @@ export const projects: Project[] = [
     },
     links: {},
     status: "private",
-    featured: false,
+    featured: true,
     year: 2026,
   },
 ];

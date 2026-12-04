@@ -10,6 +10,7 @@ import { projects } from "@/data/projects";
 import { localizeProject } from "@/data/projectDetailCopy";
 import { useTranslation } from "@/i18n/LanguageContext";
 import { pageCopy } from "@/i18n/pageCopy";
+import { projectOutcomes } from "@/data/projectOutcomes";
 
 function GithubIcon({ className }: { className?: string }) {
   return (
@@ -70,20 +71,24 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
   const nextProject = localizeProject(projects[(currentIndex + 1) % projects.length], lang);
   const otherProjects = projects.filter((p) => p.id !== project.id).slice(0, 2);
 
+  const outcome = projectOutcomes[project.id]?.[lang];
+  const highlights = outcome ? project.highlights.slice(1) : project.highlights;
+  const primaryHighlights = highlights.slice(0, 4);
+  const additionalHighlights = highlights.slice(4);
   const screenshots = project.images.screenshots;
   const screenshotCount = screenshots.length;
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
-  const closeLightbox = useCallback(() => setLightboxIndex(null), []);
+  const closeLightbox = useCallback(() => setLightboxIndex(null), [setLightboxIndex]);
 
   const goPrev = useCallback(() =>
     setLightboxIndex((i) => (i === null ? null : (i - 1 + screenshotCount) % screenshotCount)),
-    [screenshotCount]
+    [screenshotCount, setLightboxIndex]
   );
 
   const goNext = useCallback(() =>
     setLightboxIndex((i) => (i === null ? null : (i + 1) % screenshotCount)),
-    [screenshotCount]
+    [screenshotCount, setLightboxIndex]
   );
 
   useEffect(() => {
@@ -173,6 +178,19 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
             <p className="text-base font-mono text-primary">{project.tagline}</p>
           </motion.div>
 
+          {outcome && (
+            <motion.div {...fadeUp(0.2)} className="mb-10 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-2xl border border-primary/30 bg-primary/5 px-6 py-5">
+              <div>
+                <p className="text-xs font-mono font-semibold uppercase tracking-[0.18em] text-primary">{pageCopy[lang].outcomeLabel}</p>
+                <p className="mt-1 text-3xl font-black text-text">{outcome.value}</p>
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="text-sm font-semibold text-text">{outcome.label}</p>
+                <p className="mt-1 text-sm text-muted">{outcome.period}</p>
+              </div>
+            </motion.div>
+          )}
+
           {/* Description */}
           <motion.p {...fadeUp(0.22)} className="text-muted leading-relaxed text-base mb-12 max-w-3xl">
             {project.description}
@@ -222,13 +240,28 @@ export function ProjectDetailClient({ project: baseProject }: { project: Project
                   {pd.keyFeatures}
                 </h2>
                 <ul className="mt-4 space-y-2.5">
-                  {project.highlights.map((h) => (
-                    <li key={h} className="flex items-start gap-3 text-sm text-muted">
-                      <span className="text-primary mt-0.5 flex-shrink-0">▸</span>
-                      {h}
+                  {primaryHighlights.map((highlight) => (
+                    <li key={highlight} className="flex items-start gap-3 text-sm text-muted">
+                      <span className="mt-0.5 flex-shrink-0 text-primary">▸</span>
+                      {highlight}
                     </li>
                   ))}
                 </ul>
+                {additionalHighlights.length > 0 && (
+                  <details className="mt-5 border-t border-border pt-4">
+                    <summary className="cursor-pointer text-sm font-semibold text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                      {pageCopy[lang].moreTechnicalDetails} ({additionalHighlights.length})
+                    </summary>
+                    <ul className="mt-4 space-y-2.5">
+                      {additionalHighlights.map((highlight) => (
+                        <li key={highlight} className="flex items-start gap-3 text-sm text-muted">
+                          <span className="mt-0.5 flex-shrink-0 text-primary">▸</span>
+                          {highlight}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
               </div>
             </div>
 
