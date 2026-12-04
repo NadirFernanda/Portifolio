@@ -15,6 +15,7 @@ Dados e infraestrutura: PostgreSQL · Linux · Nginx · Git
 ## Experiência profissional
 Docente universitária · Instituto Superior Politécnico do Bié · dez. 2026 — presente
 - Aprovada em concurso público em junho de 2026, iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei.
+- Leciono Redes de Computadores e Estrutura de Dados.
 
 Cofundadora e desenvolvedora da plataforma · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — presente
 - Lancei a plataforma da empresa em português, inglês e francês, com caixas separadas para administração e pedidos comerciais.

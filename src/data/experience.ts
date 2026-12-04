@@ -14,9 +14,9 @@ export const experience: ExperienceItem[] = [
     endDate: "Present",
     location: "Cuíto, Angola",
     responsibilities: {
-      en: ["Selected in a public recruitment competition in June 2026 and officially began teaching in December 2026 at the institution where I earned my degree"],
-      pt: ["Aprovada em concurso público em junho de 2026, iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei"],
-      fr: ["Admise à un concours public en juin 2026, j'ai officiellement commencé à enseigner en décembre 2026 dans l'établissement où j'ai obtenu mon diplôme"],
+      en: ["Selected in a public recruitment competition in June 2026 and officially began teaching in December 2026 at the institution where I earned my degree", "Teach Computer Networks and Data Structures"],
+      pt: ["Aprovada em concurso público em junho de 2026, iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei", "Leciono Redes de Computadores e Estrutura de Dados"],
+      fr: ["Admise à un concours public en juin 2026, j'ai officiellement commencé à enseigner en décembre 2026 dans l'établissement où j'ai obtenu mon diplôme", "J'enseigne les réseaux informatiques et les structures de données"],
     },
     technologies: [],
   },

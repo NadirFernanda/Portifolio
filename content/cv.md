@@ -15,6 +15,7 @@ Data and infrastructure: PostgreSQL · Linux · Nginx · Git
 ## Professional experience
 University Lecturer · Instituto Superior Politécnico do Bié · Dec 2026 — present
 - Selected in a public recruitment competition in June 2026 and officially began teaching in December 2026 at the institution where I earned my degree.
+- Teach Computer Networks and Data Structures.
 
 Co-founder and platform developer · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — present
 - Launched the company's platform in Portuguese, English and French, with separate administration and commercial inboxes for enquiries.

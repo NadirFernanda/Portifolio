@@ -10,6 +10,7 @@ Docente universitária no Instituto Superior Politécnico do Bié desde dezembro
 ## Experiência docente
 Docente Universitária · Instituto Superior Politécnico do Bié · dez. 2026 — presente
 - Aprovada em concurso público em junho de 2026; iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei.
+- Leciono Redes de Computadores e Estrutura de Dados.
 
 ## Projetos para o ensino superior
 - [Plataforma institucional e candidaturas do ISP-Bié](https://www.fernandagoncalves.dev/projects/isp-bie) · 2023 — Digitalizei as candidaturas ao exame de acesso, antes feitas em papel. A correção anónima e os registos de auditoria dão rastreabilidade ao processo em sete perfis de funcionários.
