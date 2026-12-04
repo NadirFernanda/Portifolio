@@ -7,9 +7,9 @@ export const projectCardSummaries: Record<string, Record<Language, string>> = {
     fr: "Le recrutement pour les gardes est passé de WhatsApp à un parcours réunissant candidatures, vérification des dossiers et planification.",
   },
   angolawifi: {
-    en: "More than 70 vouchers sold online. Confirmed plan payments activate service without WhatsApp receipts or manual checks.",
-    pt: "A loja vendeu mais de 70 vouchers. Pagamentos de planos confirmados ativam o serviço sem comprovativos por WhatsApp.",
-    fr: "Plus de 70 bons ont été vendus en ligne. Les paiements confirmés activent les forfaits sans justificatif WhatsApp.",
+    en: "More than 70 vouchers sold online in two weeks. Confirmed plan payments activate service without WhatsApp receipts or manual checks.",
+    pt: "A loja vendeu mais de 70 vouchers em duas semanas. Pagamentos de planos confirmados ativam o serviço sem comprovativos por WhatsApp.",
+    fr: "Plus de 70 bons ont été vendus en ligne en deux semaines. Les paiements confirmés activent les forfaits sans justificatif WhatsApp.",
   },
   "isp-bie": {
     en: "6,610 applications managed in 2026/27 through online admissions with anonymous grading and audit trails.",

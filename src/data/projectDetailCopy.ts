@@ -28,11 +28,11 @@ export const projectDetailCopy: Record<Exclude<Language, "en">, Record<string, L
     angolawifi: {
       name: "AngolWifi — Loja Online",
       tagline: "Compra de planos online com ativação automática",
-      description: "Loja para clientes comprarem planos de internet e vouchers. Depois do pagamento via EMIS GPO, a loja comunica a confirmação ao sistema de gestão da AngolWifi por API, que ativa o plano automaticamente. Os clientes deixam de enviar comprovativos por WhatsApp e esperar pela ativação manual. A loja vendeu mais de 70 vouchers.",
+      description: "Loja para clientes comprarem planos de internet e vouchers. Depois do pagamento via EMIS GPO, a loja comunica a confirmação ao sistema de gestão da AngolWifi por API, que ativa o plano automaticamente. Os clientes deixam de enviar comprovativos por WhatsApp e esperar pela ativação manual. A loja vendeu mais de 70 vouchers em duas semanas.",
       problem: "Antes, os clientes enviavam comprovativos por WhatsApp e esperavam que um técnico confirmasse o pagamento e ativasse o plano. Uma mensagem perdida podia deixar um cliente que já tinha pago sem serviço durante dias.",
       role: "Desenhei e desenvolvi a loja online, a integração com EMIS GPO, a comunicação por API para ativar planos, a configuração do servidor e a publicação.",
       highlights: [
-        "Mais de 70 vouchers vendidos pela loja online",
+        "Mais de 70 vouchers vendidos pela loja online em duas semanas",
         "O pagamento confirmado na loja inicia a ativação automática do plano no sistema de gestão separado",
         "Os clientes já não precisam de enviar comprovativos por WhatsApp nem esperar pela ativação manual de um técnico",
         "Integração com EMIS GPO através de um fluxo de pagamento alojado, que mantém os dados do cartão fora da aplicação",
@@ -180,11 +180,11 @@ export const projectDetailCopy: Record<Exclude<Language, "en">, Record<string, L
     angolawifi: {
       name: "AngolWifi — Boutique en ligne",
       tagline: "Achat de forfaits en ligne avec activation automatique",
-      description: "Boutique permettant aux clients d'acheter des forfaits internet et des bons. Après un paiement via EMIS GPO, la boutique transmet sa confirmation au système de gestion distinct d'AngolWifi par API, qui active le forfait automatiquement. Les clients n'ont plus à envoyer un reçu sur WhatsApp ni à attendre une activation manuelle. Plus de 70 bons ont été vendus.",
+      description: "Boutique permettant aux clients d'acheter des forfaits internet et des bons. Après un paiement via EMIS GPO, la boutique transmet sa confirmation au système de gestion distinct d'AngolWifi par API, qui active le forfait automatiquement. Les clients n'ont plus à envoyer un reçu sur WhatsApp ni à attendre une activation manuelle. Plus de 70 bons ont été vendus en deux semaines.",
       problem: "Auparavant, les clients envoyaient leurs reçus par WhatsApp et attendaient qu'un technicien vérifie le paiement et active le forfait. Un message manqué pouvait priver de service un client qui avait déjà payé pendant plusieurs jours.",
       role: "J'ai conçu et développé la boutique en ligne, l'intégration EMIS GPO, l'échange par API pour activer les forfaits, la configuration du serveur et le déploiement.",
       highlights: [
-        "Plus de 70 bons vendus dans la boutique en ligne",
+        "Plus de 70 bons vendus dans la boutique en ligne en deux semaines",
         "Un paiement confirmé dans la boutique déclenche l'activation automatique du forfait dans le système de gestion distinct",
         "Les clients n'ont plus à envoyer de reçus sur WhatsApp ni à attendre l'activation manuelle par un technicien",
         "Intégration EMIS GPO par un parcours de paiement hébergé, gardant la saisie des données bancaires hors de l'application",

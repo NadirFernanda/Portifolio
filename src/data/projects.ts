@@ -37,8 +37,9 @@ export const projects: Project[] = [
       "PM2 process manager with separate cron worker — survives crashes in production",
     ],
     images: {
-      thumbnail: "/images/projects/medfreela/medfreela.ao_candidatura.png",
+      thumbnail: "/images/projects/medfreela/medfreela-home-2026-12.png",
       screenshots: [
+        "/images/projects/medfreela/medfreela-home-2026-12.png",
         "/images/projects/medfreela/medfreela.ao_candidatura.png",
         "/images/projects/medfreela/medfreela.ao_login.png",
       ],
@@ -69,7 +70,7 @@ export const projects: Project[] = [
       "PHP-FPM",
     ],
     highlights: [
-      "More than 70 vouchers sold through the online store",
+      "More than 70 vouchers sold through the online store in two weeks",
       "Confirmed store payment triggers automatic plan activation in the separate management system",
       "Customers no longer need to send receipts through WhatsApp or wait for a technician to activate service",
       "EMIS GPO integration through a hosted payment flow, keeping card entry outside the application",
