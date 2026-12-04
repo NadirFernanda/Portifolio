@@ -4,11 +4,11 @@ export const projects: Project[] = [
   {
     id: "medfreela",
     name: "MedFreela",
-    tagline: "Healthcare professional hiring platform",
+    tagline: "Healthcare shift hiring, from posting to protected payment",
     description:
-      "Full-stack platform connecting healthcare institutions with freelance health professionals in Angola. Features a complete hire-to-payment flow: shift scheduling, escrow-based payments via Multicaixa Express, earnings dashboard, and a full administrative panel — all server-rendered and deployed on a Linux VPS.",
+      "MedFreela turns healthcare shift hiring that was coordinated in a WhatsApp group into a structured platform. Clinics can publish shifts with specialty, schedule, location, pay and equipment; verified professionals can find opportunities and apply; institutions can review applications and select a candidate. Scheduling, local payments through Multicaixa Express, professional earnings and administration are handled in the same product.",
     problem:
-      "Healthcare institutions in Angola had no reliable, digital way to hire qualified freelance professionals on demand. Existing solutions were generic and didn't account for local payment infrastructure (no Stripe/PayPal), Angolan ID validation, or local terminology.",
+      "Healthcare institutions and professionals coordinated shifts in a WhatsApp group. Opportunities and replies were mixed into chat messages rather than organized by shift, applicant and decision. A dedicated workflow was needed for eligibility checks, scheduling, local payments and visibility into each application.",
     role: "Designed and built by me — database schema, server actions, frontend, custom payment logic, Angolan BI validation, Linux server configuration, and production deploy — bringing in contractors when the scope called for it.",
     stack: [
       "Next.js 16",
@@ -24,6 +24,11 @@ export const projects: Project[] = [
       "sharp",
     ],
     highlights: [
+      "Institutions publish a shift with specialty, date, location, remuneration and equipment so professionals can assess the opportunity before applying",
+      "Verified professionals browse shifts, apply in the platform and see whether an application was selected",
+      "Institutions review applications and select a professional in a structured workflow instead of coordinating the decision in a WhatsApp group",
+      "Shift scheduling, protected local payment through Multicaixa Express and an earnings dashboard connect hiring with payment",
+      "Consulting-room owners can list available hours and declared equipment for hourly use",
       "Custom escrow payment system — no Stripe, built for Multicaixa Express and TPA",
       "Angolan BI number validation (9 digits + 2 letters + 1 digit) implemented from scratch",
       "Server-side rate limiting with Redis to block brute-force on auth routes",
