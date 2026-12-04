@@ -1,4 +1,4 @@
-"""Generate both downloadable CVs from the English and Portuguese sources.
+"""Generate the downloadable CVs from their Markdown sources.
 
 Requires: pip install reportlab
 """
@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CV_FILES = (
     (ROOT / "content" / "cv.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv.pdf", "English"),
     (ROOT / "content" / "cv-pt.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv-pt.pdf", "Português"),
+    (ROOT / "content" / "cv-academico-pt.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv-academico-pt.pdf", "Académico — Português"),
 )
 MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 

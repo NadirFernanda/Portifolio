@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Briefcase, GraduationCap, MapPin } from "lucide-react";
+import { Briefcase, FileDown, GraduationCap, MapPin } from "lucide-react";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { experience } from "@/data/experience";
 import { useTranslation } from "@/i18n/LanguageContext";
@@ -84,6 +84,15 @@ export function ExperienceSection() {
                         </span>
                       ))}
                     </div>
+                  )}
+                  {item.type === "teaching" && (
+                    <a
+                      href="/cv/fernanda-goncalves-cv-academico-pt.pdf"
+                      className="mt-5 inline-flex items-center gap-2 rounded-lg border border-primary/40 px-3 py-2 text-sm font-medium text-primary hover:bg-primary/10 transition-colors"
+                    >
+                      <FileDown className="h-4 w-4" />
+                      {t.experience.academicCV}
+                    </a>
                   )}
                 </div>
               </motion.div>

@@ -37,8 +37,11 @@ export const projects: Project[] = [
       "PM2 process manager with separate cron worker — survives crashes in production",
     ],
     images: {
-      thumbnail: "/images/projects/medfreela/medfreela.ao_login.png",
-      screenshots: ["/images/projects/medfreela/medfreela.ao_login.png"],
+      thumbnail: "/images/projects/medfreela/medfreela.ao_candidatura.png",
+      screenshots: [
+        "/images/projects/medfreela/medfreela.ao_candidatura.png",
+        "/images/projects/medfreela/medfreela.ao_login.png",
+      ],
     },
     links: {
       demo: "https://medfreela.ao",

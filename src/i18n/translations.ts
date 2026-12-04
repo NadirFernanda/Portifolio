@@ -70,6 +70,7 @@ export interface Translations {
     label: string;
     title: string;
     present: string;
+    academicCV: string;
     types: {
       "full-time": string;
       freelance: string;
@@ -203,6 +204,7 @@ export const translations: Record<Language, Translations> = {
       label: "Experience",
       title: "Professional Background",
       present: "Present",
+      academicCV: "Download academic CV (PT)",
       types: {
         "full-time": "Full-time",
         freelance: "Freelance",
@@ -336,6 +338,7 @@ export const translations: Record<Language, Translations> = {
       label: "Experiência",
       title: "Histórico Profissional",
       present: "Presente",
+      academicCV: "Descarregar CV académico",
       types: {
         "full-time": "Tempo Integral",
         freelance: "Freelance",
@@ -469,6 +472,7 @@ export const translations: Record<Language, Translations> = {
       label: "Expérience",
       title: "Parcours professionnel",
       present: "Présent",
+      academicCV: "Télécharger le CV académique (PT)",
       types: {
         "full-time": "Temps plein",
         freelance: "Freelance",
