@@ -5,22 +5,15 @@ fernanda@fernandagoncalves.dev · +244 938 115 567
 www.fernandagoncalves.dev · github.com/NadirFernanda
 
 ## Profile
-Computer engineer building web platforms for organizations in healthcare, education, connectivity and mining. Experienced across backend APIs, frontend interfaces, PostgreSQL databases and Linux deployment. Open to remote software engineering opportunities.
+Full-stack developer turning manual and fragmented workflows into production web systems for education, connectivity, healthcare and mining. Built digital admissions with anonymous grading, online internet-plan purchases linked to internal operations, and hiring flows with local payments. I take projects from requirements and database design through deployment. Open to remote software engineering opportunities.
 
 ## Professional experience
 Independent Software Developer · Angola / Remote
-- Designed and implemented web applications using Laravel, Next.js and PostgreSQL.
-- Built administration interfaces, authentication and payment workflows for client projects.
-- Configured Linux servers, Nginx and application deployment for production systems.
-- Worked with stakeholders to turn operational requirements into usable software.
-
-## Selected projects
-- AMIS — Corporate platform for an Angolan mining consultancy. Built multilingual content, administration and a commercial inbox with separate access permissions. Laravel, PHP, Blade.
-- ISP-Bié — Institutional website and admissions workflows for a higher-education institute. Laravel, Blade, Tailwind CSS.
-- AngolWifi Online Store — Customer-facing shop for internet plans and vouchers with local payment integration. Laravel, PHP, SQLite.
-- AngolWifi Management System — Separate internal system for clients, plans, support and MikroTik operations. Laravel, PHP, PostgreSQL.
-- MedFreela — Healthcare professional hiring platform with scheduling and payment workflows. Next.js, React, TypeScript, PostgreSQL.
-- 24h Remoto — Marketplace connecting clients and freelancers in Angola. Laravel, Livewire, PHP.
+- ISP-Bié — Replaced paper-based entrance-exam steps with a digital admissions workflow spanning applications, payment checks, document review, room assignment and results. Anonymous grading and audit logs make decisions traceable across seven staff roles.
+- AngolWifi — Built an online store with local EMIS GPO payments and connected it by API to a separate management system. Customers can buy plans and vouchers online; staff can manage clients, support, expiry alerts and MikroTik operations in the internal system.
+- AMIS — Turned a static brochure site into a multilingual platform where staff can publish courses and equipment updates and handle enquiries through a role-separated commercial inbox, without relying on a developer for routine content changes.
+- MedFreela — Built a hiring-to-payment flow with shift scheduling, role-based access and local payments so healthcare institutions can find and contract freelance professionals through a platform designed for Angola.
+- 24h Remoto — Built proposal, escrow, dispute and local payment workflows so Angolan clients and freelancers can negotiate, pay and deliver remote work through a structured process.
 
 ## Technical skills
 PHP · Laravel · JavaScript · TypeScript · React · Next.js · PostgreSQL · REST APIs · Linux · Nginx · Git

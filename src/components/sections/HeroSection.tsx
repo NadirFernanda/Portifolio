@@ -151,12 +151,11 @@ export function HeroSection() {
             >
               {t.hero.seeMyWork}
             </a>
-            <ContactButton
-              link={contactLinks.find((l) => l.type === "cv")!}
-              variant="ghost"
-              size="md"
-              showLabel
-            />
+            {contactLinks
+              .filter((link) => link.type === "cv")
+              .map((link) => (
+                <ContactButton key={link.id} link={link} variant="ghost" size="md" showLabel />
+              ))}
           </motion.div>
 
           {/* Social links */}

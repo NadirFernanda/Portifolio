@@ -1,4 +1,4 @@
-"""Generate the downloadable CV from content/cv.md.
+"""Generate both downloadable CVs from the English and Portuguese sources.
 
 Requires: pip install reportlab
 """
@@ -16,8 +16,10 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "content" / "cv.md"
-OUTPUT = ROOT / "public" / "cv" / "fernanda-goncalves-cv.pdf"
+CV_FILES = (
+    (ROOT / "content" / "cv.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv.pdf", "English"),
+    (ROOT / "content" / "cv-pt.md", ROOT / "public" / "cv" / "fernanda-goncalves-cv-pt.pdf", "Português"),
+)
 
 
 def register_fonts():
@@ -42,27 +44,28 @@ def main():
     heading = ParagraphStyle("Heading", parent=body, fontName=bold, fontSize=11, leading=14, textColor=colors.HexColor("#183153"), spaceBefore=11, spaceAfter=5)
     bullet = ParagraphStyle("Bullet", parent=body, leftIndent=13, firstLineIndent=-9, spaceAfter=6)
 
-    story = []
-    for line in SOURCE.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if not line:
-            story.append(Spacer(1, 3))
-        elif line.startswith("# "):
-            story.append(Paragraph(escape(line[2:]), name))
-        elif line.startswith("## "):
-            story.append(Paragraph(escape(line[3:]), heading))
-        elif line.startswith("- "):
-            story.append(Paragraph("• " + escape(line[2:]), bullet))
-        elif not any(isinstance(item, Paragraph) and item.style.name == "Heading" for item in story):
-            story.append(Paragraph(escape(line), intro))
-        else:
-            story.append(Paragraph(escape(line), body))
+    for source, output, language in CV_FILES:
+        story = []
+        for line in source.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line:
+                story.append(Spacer(1, 3))
+            elif line.startswith("# "):
+                story.append(Paragraph(escape(line[2:]), name))
+            elif line.startswith("## "):
+                story.append(Paragraph(escape(line[3:]), heading))
+            elif line.startswith("- "):
+                story.append(Paragraph("• " + escape(line[2:]), bullet))
+            elif not any(isinstance(item, Paragraph) and item.style.name == "Heading" for item in story):
+                story.append(Paragraph(escape(line), intro))
+            else:
+                story.append(Paragraph(escape(line), body))
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    doc = SimpleDocTemplate(str(OUTPUT), pagesize=A4, rightMargin=42, leftMargin=42, topMargin=34, bottomMargin=34,
-                            title="Fernanda Gonçalves — CV", author="Fernanda Gonçalves")
-    doc.build(story)
-    print(OUTPUT)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        doc = SimpleDocTemplate(str(output), pagesize=A4, rightMargin=42, leftMargin=42, topMargin=34, bottomMargin=34,
+                                title=f"Fernanda Gonçalves — CV ({language})", author="Fernanda Gonçalves")
+        doc.build(story)
+        print(output)
 
 
 if __name__ == "__main__":

@@ -39,7 +39,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 The contact form requires `RESEND_API_KEY` and `CONTACT_EMAIL` in the production environment. Set `CONTACT_FROM_EMAIL` to an address on a domain verified in Resend. If Resend rejects a message, the form now shows an error and the direct email address.
 
-The downloadable CV is generated from `content/cv.md`. After editing that file, install ReportLab and run `python scripts/generate_cv.py`, then commit the updated PDF in `public/cv/`.
+The downloadable CVs are generated from `content/cv.md` (English) and `content/cv-pt.md` (Portuguese). After editing either file, install ReportLab and run `python scripts/generate_cv.py`, then commit both updated PDFs in `public/cv/`. The English PDF keeps its existing URL; the Portuguese PDF is served at `/cv/fernanda-goncalves-cv-pt.pdf`.
 
 ### Testemunhos com moderação
 

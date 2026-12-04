@@ -26,8 +26,14 @@ export const contactLinks: ContactLink[] = [
     type: "whatsapp",
   },
   {
-    id: "cv",
-    label: "Download CV",
+    id: "cv-pt",
+    label: "CV (Português)",
+    href: "/cv/fernanda-goncalves-cv-pt.pdf",
+    type: "cv",
+  },
+  {
+    id: "cv-en",
+    label: "CV (English)",
     href: "/cv/fernanda-goncalves-cv.pdf",
     type: "cv",
   },
