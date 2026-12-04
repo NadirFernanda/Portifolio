@@ -6,6 +6,7 @@ export const testimonialCopy: Record<Language, {
   description: string;
   noItems: string;
   formTitle: string;
+  moderationLink: string;
   name: string;
   email: string;
   emailHint: string;
@@ -24,6 +25,7 @@ export const testimonialCopy: Record<Language, {
     description: "Every testimonial is reviewed before it appears here.",
     noItems: "No testimonials published yet. You can be the first to share your experience.",
     formTitle: "Share your experience",
+    moderationLink: "Moderation login",
     name: "Name",
     email: "Email",
     emailHint: "Your email is used only for review and is never published.",
@@ -42,6 +44,7 @@ export const testimonialCopy: Record<Language, {
     description: "Todos os testemunhos são revistos antes de serem publicados.",
     noItems: "Ainda não há testemunhos publicados. Pode ser a primeira pessoa a partilhar a sua experiência.",
     formTitle: "Partilhe a sua experiência",
+    moderationLink: "Aceder à moderação",
     name: "Nome",
     email: "Email",
     emailHint: "O email serve apenas para a revisão e nunca será publicado.",
@@ -60,6 +63,7 @@ export const testimonialCopy: Record<Language, {
     description: "Chaque témoignage est examiné avant sa publication.",
     noItems: "Aucun témoignage publié pour le moment. Vous pouvez être la première personne à partager votre expérience.",
     formTitle: "Partagez votre expérience",
+    moderationLink: "Accéder à la modération",
     name: "Nom",
     email: "Email",
     emailHint: "Votre email sert uniquement à la vérification et n'est jamais publié.",

@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Quote } from "lucide-react";
+import { LockKeyhole, Quote } from "lucide-react";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { useTranslation } from "@/i18n/LanguageContext";
 import { testimonialCopy } from "@/data/testimonialCopy";
@@ -67,7 +68,16 @@ export function TestimonialsSection() {
         ) : <p className="text-center text-sm text-muted">{t.noItems}</p>}
 
         <div className="mx-auto mt-14 max-w-2xl rounded-2xl border border-border bg-surface-card p-6 sm:p-8">
-          <h3 className="text-xl font-bold text-text">{t.formTitle}</h3>
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <h3 className="text-xl font-bold text-text">{t.formTitle}</h3>
+            <Link
+              href="/admin/testimonials/login"
+              className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2.5 text-sm font-semibold text-muted transition-colors hover:border-primary/50 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              <LockKeyhole className="h-4 w-4" aria-hidden="true" />
+              {t.moderationLink}
+            </Link>
+          </div>
           <form onSubmit={submit} className="mt-6 space-y-5">
             <div className="grid gap-5 sm:grid-cols-2">
               <label className="text-sm text-muted">{t.name}

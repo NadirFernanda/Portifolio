@@ -50,7 +50,7 @@ export const projects: Project[] = [
     },
     status: "production",
     featured: true,
-    year: 2024,
+    year: 2025,
   },
   {
     id: "angolawifi",
@@ -89,7 +89,7 @@ export const projects: Project[] = [
     },
     status: "production",
     featured: true,
-    year: 2024,
+    year: 2025,
   },
   {
     id: "isp-bie",
@@ -227,7 +227,7 @@ export const projects: Project[] = [
     links: {},
     status: "production",
     featured: true,
-    year: 2024,
+    year: 2025,
   },
   {
     id: "24horas",
