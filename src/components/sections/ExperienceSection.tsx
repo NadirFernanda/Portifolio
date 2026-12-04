@@ -33,7 +33,7 @@ export function ExperienceSection() {
               >
                 {/* Timeline dot */}
                 <div className="absolute left-0 top-1 w-8 h-8 rounded-full bg-surface-card border-2 border-primary flex items-center justify-center">
-                  {item.type === "education"
+                  {item.type === "education" || item.type === "teaching"
                     ? <GraduationCap className="h-3.5 w-3.5 text-primary" />
                     : <Briefcase className="h-3.5 w-3.5 text-primary" />}
                 </div>
@@ -63,7 +63,7 @@ export function ExperienceSection() {
                   </div>
 
                   {/* Responsibilities */}
-                  <ul className="space-y-2 mb-4">
+                  <ul className={`space-y-2 ${item.technologies.length > 0 ? "mb-4" : ""}`}>
                     {item.responsibilities[lang].map((r) => (
                       <li key={r} className="flex items-start gap-2 text-sm text-muted">
                         <span className="text-primary mt-1.5 text-xs">▸</span>
@@ -73,16 +73,18 @@ export function ExperienceSection() {
                   </ul>
 
                   {/* Technologies */}
-                  <div className="flex flex-wrap gap-1.5 pt-4 border-t border-border">
-                    {item.technologies.map((tech) => (
-                      <span
-                        key={tech}
-                        className="text-xs px-2 py-0.5 rounded font-mono bg-surface-light text-muted border border-border"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
+                  {item.technologies.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5 pt-4 border-t border-border">
+                      {item.technologies.map((tech) => (
+                        <span
+                          key={tech}
+                          className="text-xs px-2 py-0.5 rounded font-mono bg-surface-light text-muted border border-border"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </motion.div>
             ))}

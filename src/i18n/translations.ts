@@ -76,6 +76,7 @@ export interface Translations {
       contract: string;
       founder: string;
       education: string;
+      teaching: string;
     };
   };
   contact: {
@@ -208,6 +209,7 @@ export const translations: Record<Language, Translations> = {
         contract: "Contract",
         founder: "Founder",
         education: "Education",
+        teaching: "Teaching",
       },
     },
     contact: {
@@ -340,6 +342,7 @@ export const translations: Record<Language, Translations> = {
         contract: "Contrato",
         founder: "Fundadora",
         education: "Formação",
+        teaching: "Docência",
       },
     },
     contact: {
@@ -472,6 +475,7 @@ export const translations: Record<Language, Translations> = {
         contract: "Contrat",
         founder: "Fondatrice",
         education: "Formation",
+        teaching: "Enseignement",
       },
     },
     contact: {

@@ -2,6 +2,25 @@ import type { ExperienceItem } from "@/types";
 
 export const experience: ExperienceItem[] = [
   {
+    id: "ispbie-lecturer",
+    title: {
+      en: "University Lecturer",
+      pt: "Docente Universitária",
+      fr: "Enseignante Universitaire",
+    },
+    company: "Instituto Superior Politécnico do Bié",
+    type: "teaching",
+    startDate: "Dec 2026",
+    endDate: "Present",
+    location: "Cuíto, Angola",
+    responsibilities: {
+      en: ["Selected in a public recruitment competition in June 2026 and officially began teaching in December 2026 at the institution where I earned my degree"],
+      pt: ["Aprovada em concurso público em junho de 2026, iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei"],
+      fr: ["Admise à un concours public en juin 2026, j'ai officiellement commencé à enseigner en décembre 2026 dans l'établissement où j'ai obtenu mon diplôme"],
+    },
+    technologies: [],
+  },
+  {
     id: "amis-cofounder",
     title: {
       en: "Co-founder & Platform Developer",

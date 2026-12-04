@@ -13,6 +13,9 @@ Frontend: TypeScript · JavaScript · React · Next.js
 Dados e infraestrutura: PostgreSQL · Linux · Nginx · Git
 
 ## Experiência profissional
+Docente universitária · Instituto Superior Politécnico do Bié · dez. 2026 — presente
+- Aprovada em concurso público em junho de 2026, iniciei oficialmente a docência em dezembro de 2026 na instituição onde me formei.
+
 Cofundadora e desenvolvedora da plataforma · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — presente
 - Cofundei a empresa e desenvolvi desde o lançamento a plataforma em português, inglês e francês para serviços, equipamentos e cursos, com áreas separadas de administração e pedidos comerciais.
 

@@ -13,6 +13,9 @@ Frontend: TypeScript · JavaScript · React · Next.js
 Data and infrastructure: PostgreSQL · Linux · Nginx · Git
 
 ## Professional experience
+University Lecturer · Instituto Superior Politécnico do Bié · Dec 2026 — present
+- Selected in a public recruitment competition in June 2026 and officially began teaching in December 2026 at the institution where I earned my degree.
+
 Co-founder and platform developer · [AMIS](https://www.fernandagoncalves.dev/projects/amis) · 2026 — present
 - Co-founded the company and built its Portuguese, English and French platform for services, equipment and courses from launch, with separate administration and commercial enquiry areas.
 
