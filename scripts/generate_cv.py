@@ -8,7 +8,7 @@ import re
 from xml.sax.saxutils import escape
 
 from reportlab.lib import colors
-from reportlab.lib.enums import TA_CENTER
+from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
@@ -55,11 +55,11 @@ def register_fonts():
 
 def main():
     regular, bold = register_fonts()
-    body = ParagraphStyle("Body", fontName=regular, fontSize=9.2, leading=13, textColor=colors.HexColor("#263238"), spaceAfter=5)
+    body = ParagraphStyle("Body", fontName=regular, fontSize=9.2, leading=13, textColor=colors.HexColor("#263238"), alignment=TA_JUSTIFY, spaceAfter=5)
     name = ParagraphStyle("Name", parent=body, fontName=bold, fontSize=20, leading=24, textColor=colors.HexColor("#183153"), alignment=TA_CENTER, spaceAfter=4)
     intro = ParagraphStyle("Intro", parent=body, fontSize=9, leading=12, alignment=TA_CENTER, spaceAfter=3)
-    heading = ParagraphStyle("Heading", parent=body, fontName=bold, fontSize=11, leading=14, textColor=colors.HexColor("#183153"), spaceBefore=11, spaceAfter=5)
-    bullet = ParagraphStyle("Bullet", parent=body, leftIndent=13, firstLineIndent=-9, spaceAfter=6)
+    heading = ParagraphStyle("Heading", parent=body, fontName=bold, fontSize=11, leading=14, textColor=colors.HexColor("#183153"), alignment=TA_LEFT, spaceBefore=11, spaceAfter=5)
+    bullet = ParagraphStyle("Bullet", parent=body, alignment=TA_JUSTIFY, leftIndent=13, firstLineIndent=-9, spaceAfter=6)
 
     for source, output, language in CV_FILES:
         story = []
