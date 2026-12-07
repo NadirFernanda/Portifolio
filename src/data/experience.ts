@@ -57,7 +57,7 @@ export const experience: ExperienceItem[] = [
     },
     company: "Freelance",
     type: "freelance",
-    startDate: "Nov 2025",
+    startDate: "2023",
     endDate: "Present",
     location: "Remote · Angola",
     responsibilities: {

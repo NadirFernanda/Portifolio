@@ -20,7 +20,7 @@ Docente Universitária · Instituto Superior Politécnico do Bié · dez. 2026 �
 Cofundadora e desenvolvedora da plataforma · [AMIS](https://www.fernandagoncalves.dev/pt/projects/amis) · 2026 — presente
 - Lancei uma plataforma em português, inglês e francês para apresentar serviços, equipamentos e cursos, com áreas separadas de administração e pedidos comerciais.
 
-Desenvolvedora de Software Independente · Angola / Remoto · nov. 2025 — presente
+Desenvolvedora de Software Independente · Angola / Remoto · 2023 — presente
 - Desenvolvo plataformas web da análise de requisitos à publicação, com Laravel, React/Next.js e PostgreSQL.
 
 ## Formação

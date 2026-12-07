@@ -20,7 +20,7 @@ University Lecturer · Instituto Superior Politécnico do Bié · Dec 2026 — p
 Co-founder and platform developer · [AMIS](https://www.fernandagoncalves.dev/en/projects/amis) · 2026 — present
 - Launched the company's platform in Portuguese, English and French, with separate administration and commercial inboxes for enquiries.
 
-Independent Software Developer · Angola / Remote · Nov 2025 — present
+Independent Software Developer · Angola / Remote · 2023 — present
 - Deliver production platforms for healthcare, education, connectivity and online services, from requirements and data models through deployment.
 
 ## Selected projects
