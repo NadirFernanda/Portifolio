@@ -8,9 +8,9 @@ interface Outcome {
 
 export const projectOutcomes: Record<string, Record<Language, Outcome>> = {
   angolawifi: {
-    en: { value: ">70", label: "vouchers sold through the online store", period: "in two weeks" },
-    pt: { value: ">70", label: "vouchers vendidos pela loja online", period: "em duas semanas" },
-    fr: { value: ">70", label: "bons vendus dans la boutique en ligne", period: "en deux semaines" },
+    en: { value: "120", label: "paid voucher units, direct and reseller sales", period: "24 Mar–7 Apr 2026" },
+    pt: { value: "120", label: "vouchers pagos, vendas diretas e a revendedores", period: "24 mar–7 abr 2026" },
+    fr: { value: "120", label: "bons payés, ventes directes et revendeurs", period: "24 mars–7 avr. 2026" },
   },
   "isp-bie": {
     en: { value: "6,610", label: "applications managed by the platform", period: "2026/27 academic year" },

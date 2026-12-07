@@ -25,7 +25,7 @@ Independent Software Developer · Angola / Remote · 2023 — present
 
 ## Selected projects
 - [24h Remoto](https://www.fernandagoncalves.dev/en/projects/24horas) · 2026 · Laravel/Livewire — Brought proposals, protected payments and dispute resolution into one workflow for remote clients and freelancers.
-- [AngolWifi — store](https://www.fernandagoncalves.dev/en/projects/angolawifi) and [management](https://www.fernandagoncalves.dev/en/projects/angolawifi-management) · 2025 · Laravel/SQLite + PostgreSQL — Confirmed payments trigger plan activation without WhatsApp receipts or manual checks. The online store sold more than 70 vouchers in two weeks. One technician workspace manages customers and plans, with five-day expiry alerts and MikroTik suspension.
+- [AngolWifi — store](https://www.fernandagoncalves.dev/en/projects/angolawifi) and [management](https://www.fernandagoncalves.dev/en/projects/angolawifi-management) · 2025 · Laravel/PostgreSQL — Confirmed payments trigger plan activation without WhatsApp receipts or manual checks. Direct and reseller purchases totalled 120 paid voucher units in 14 days. One technician workspace manages customers and plans, with five-day expiry alerts and MikroTik suspension.
 - [MedFreela](https://www.fernandagoncalves.dev/en/projects/medfreela) · 2025 · Next.js/TypeScript — Moved healthcare shift hiring from WhatsApp to applications, credential review and scheduling in one platform; institutions can compare candidates and track payment status.
 - [ISP-Bié](https://www.fernandagoncalves.dev/en/projects/isp-bie) · 2023 · Laravel/PHP — Digitized admissions; the platform managed 6,610 applications in 2026/27. Anonymous grading and audit logs trace decisions across seven staff roles.
 
